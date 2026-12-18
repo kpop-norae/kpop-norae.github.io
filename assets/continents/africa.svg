@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="아프리카">
+  <title>아프리카</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88"/><stop offset="0.55" stop-color="#c026d3"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+  <path fill="url(#g)" d="M28 14 L52 8 L72 14 L88 30 L80 42 L72 48 L68 66 L58 86 L48 96 L40 80 L36 60 L24 48 L14 38 L18 24 Z"/>
+  <ellipse cx="82" cy="72" rx="5" ry="12" fill="url(#g)" transform="rotate(24 82 72)"/>
+</svg>
