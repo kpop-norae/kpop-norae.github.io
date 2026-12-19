@@ -1,6 +1,6 @@
-# K-PoP learn · Concert Hub
+# K-POP Hub
 
-One mobile-first page that collects this season's K-pop shows — official ticket links,
+K-POP Hub — one mobile-first page that collects this season's K-pop shows — official ticket links,
 date/venue/price facts, and a "Learn Korean with [artist]'s lyrics" button under every card.
 
 Live: https://kpop-norae.github.io/
