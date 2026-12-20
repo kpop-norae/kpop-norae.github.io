@@ -271,8 +271,36 @@ function openDetail(id,imminent=false){
     </div>`;
   detail.classList.add('open');
 }
-document.getElementById('detailClose').addEventListener('click',()=>detail.classList.remove('open'));
-detail.addEventListener('click',e=>{if(e.target===detail)detail.classList.remove('open')});
+/* deep links: https://kpop-norae.github.io/?c=taeyong · ?concert=taeyong · #taeyong · #/concert/taeyong */
+const DEEP_ALIASES={seventeen:'jeonghan-joshua',svt:'jeonghan-joshua',jxj:'jeonghan-joshua',jeonghan:'jeonghan-joshua',joshua:'jeonghan-joshua',jeonghanxjoshua:'jeonghan-joshua',skz:'straykids',tomorrowxtogether:'txt',army:'bts'};
+const normKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+function deepLinkRaw(){
+  try{const q=new URLSearchParams(location.search);const v=(q.get('c')||q.get('concert')||'').trim();if(v)return v;}catch(e){}
+  const h=decodeURIComponent((location.hash||'').replace(/^#/,'')).replace(/^\//,'');
+  if(!h||h==='top'||h.indexOf('continent/')===0)return '';
+  const m=h.match(/^(?:c|concert)\/(.+)$/);
+  return (m?m[1]:h).trim();
+}
+function findConcert(raw){
+  const key=normKey(raw); if(!key)return null;
+  const id=normKey(DEEP_ALIASES[key]||raw);
+  return concerts.find(c=>normKey(c.id)===id)||concerts.find(c=>normKey(c.artist)===key)||null;
+}
+function openDeepLink(){
+  const raw=deepLinkRaw(); if(!raw)return false;
+  const c=findConcert(raw); if(!c)return false;
+  openDetail(c.id); return true;
+}
+function closeDetail(){
+  detail.classList.remove('open');
+  let touched=false; const url=new URL(location.href);
+  ['c','concert'].forEach(k=>{if(url.searchParams.has(k)){url.searchParams.delete(k);touched=true;}});
+  const h=decodeURIComponent((location.hash||'').replace(/^#/,'')).replace(/^\//,'');
+  if(h&&h!=='top'&&h.indexOf('continent/')!==0){url.hash='#/';touched=true;}
+  if(touched)history.replaceState(null,'',url.pathname+url.search+url.hash);
+}
+document.getElementById('detailClose').addEventListener('click',closeDetail);
+detail.addEventListener('click',e=>{if(e.target===detail)closeDetail()});
 document.addEventListener('click',e=>{
   const card=e.target.closest('[data-concert]'); if(card){openDetail(card.dataset.concert);return;}
   const cont=e.target.closest('[data-continent]');
@@ -285,7 +313,7 @@ document.addEventListener('click',e=>{
     const y=window.scrollY;route();window.scrollTo({top:y});}
 });
 document.getElementById('logoHome').addEventListener('click',e=>{e.preventDefault();view='concert';location.hash='#/';route();window.scrollTo({top:0,behavior:'smooth'});});
-window.addEventListener('hashchange',()=>{route();window.scrollTo({top:0});});
+window.addEventListener('hashchange',()=>{route();window.scrollTo({top:0});openDeepLink();});
 const langSheet=document.getElementById('langSettings');
 function renderLangRows(){
   document.getElementById('langRows').innerHTML=CODES.map(code=>`
@@ -301,5 +329,5 @@ document.getElementById('langBtn').addEventListener('click',()=>{renderLangRows(
 document.getElementById('langClose').addEventListener('click',()=>langSheet.classList.remove('open'));
 langSheet.addEventListener('click',e=>{if(e.target===langSheet)langSheet.classList.remove('open')});
 Promise.all([fetch('concerts.json').then(r=>r.json()),fetch('albums.json').then(r=>r.json())])
- .then(([c,a])=>{concerts=c;albums=a;route();});
+ .then(([c,a])=>{concerts=c;albums=a;route();openDeepLink();});
 </script></body></html>
