@@ -164,7 +164,7 @@
   "id": "nctwish",
   "artist": "NCT WISH",
   "title": "2nd CONCERT TOUR 〈INTO THE WISH : face our WISH〉",
-  "start": "2027-01-15",
+  "start": "2027-01-14",
   "end": "2027-01-16",
   "venue": "Gocheok Sky Dome",
   "city": "SEOUL",
@@ -174,7 +174,7 @@
   ],
   "free": false,
   "link": "https://ticket.melon.com/performance/index.htm?prodId=214071",
-  "sale_note": "Tickets on Melon Ticket (global booking available)",
+  "sale_note": "On sale now · 3 shows (Jan 14 added) · Melon Ticket",
   "note": "",
   "ticket_next": null,
   "image": "img/nctwish.webp",
@@ -321,6 +321,29 @@
   "goods_name": null,
   "goods_link": null,
   "expires": "2027-03-16T23:59:59+09:00"
+ },
+ {
+  "id": "taeyong",
+  "artist": "TAEYONG",
+  "title": "2027 TAEYONG CONCERT 〈TY TRACK II – PA:JANG〉",
+  "start": "2027-02-20",
+  "end": "2027-02-21",
+  "venue": "Ticketlink Live Arena",
+  "city": "SEOUL",
+  "country": "KOREA",
+  "continents": [
+   "ASIA"
+  ],
+  "free": false,
+  "link": "https://www.ticketlink.co.kr/global/en/product/67639",
+  "sale_note": "Fan club presale Dec 21 (KR) · Dec 22 (global) · General sale Dec 23, 8PM KST",
+  "note": "VIP ₩220,000 · General ₩165,000 · NCTzen 127 (GL) Weverse verification for fan club presale · passport verification on global page.",
+  "ticket_next": "2026-12-21T20:00:00+09:00",
+  "image": "img/taeyong.webp",
+  "image_source": "Official event poster",
+  "goods_name": null,
+  "goods_link": null,
+  "expires": "2027-02-21T23:59:59+09:00"
  },
  {
   "id": "aespa",
