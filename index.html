@@ -32,10 +32,10 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .slide .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.72))}
 .slide .fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:900;text-align:center;padding:30px}
 .slide .meta{position:absolute;left:24px;right:110px;bottom:24px}
-.badge{display:inline-block;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff;font-weight:900;font-size:13px;padding:6px 12px;border-radius:999px;margin:0 6px 9px 0;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.badge{display:inline-block;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff;font-weight:900;font-size:22px;padding:12px 20px;border-radius:999px;margin:0 6px 9px 0;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .badge.free{background:#111}
-.slide h2{margin:0;font-size:clamp(24px,4vw,40px);line-height:1.18;letter-spacing:-.8px;text-shadow:0 2px 14px rgba(0,0,0,.4)}
-.slide .sub{margin-top:9px;font-size:16px;opacity:.96;line-height:1.45}
+.slide h2{margin:0;font-size:clamp(30px,5vw,48px);font-weight:900;line-height:1.18;letter-spacing:-.8px;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.slide .sub{margin-top:9px;font-size:19px;font-weight:800;opacity:.96;line-height:1.45}
 .src{padding:5px 22px 0;font-size:11px;color:#aaa}
 .page-title{padding:22px 22px 0;font-size:30px;font-weight:900;letter-spacing:-.8px}
 .page-title small{display:block;font-size:14px;color:#999;font-weight:600;margin-top:5px}
@@ -56,16 +56,16 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .cont-icon.on b{color:#a21caf;font-weight:900}
 .cont-icon:active{transform:scale(.96)}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;padding:24px 22px 2px}
-.sec-head h2{margin:0;font-size:22px;font-weight:900;letter-spacing:-.5px}
+.sec-head h2{margin:0;font-size:28px;font-weight:900;letter-spacing:-.5px}
 .sortbar{display:flex;gap:6px}
-.sortbtn{border:1.5px solid #ececf1;background:#fff;color:#777;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800}
+.sortbtn{border:2px solid #ececf1;background:#fff;color:#555;border-radius:999px;padding:12px 20px;font-size:18px;font-weight:900}
 .sortbtn.on{border-color:transparent;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff;box-shadow:0 6px 16px rgba(192,38,211,.25)}
 .list{display:grid;grid-template-columns:1fr;gap:0;padding:8px 6px}
 @media(min-width:760px){.list{grid-template-columns:1fr 1fr}.carousel{padding-inline:13%}.slide{flex-basis:min(74%,860px)}.banner-count{right:calc(13% + 16px)}}
-.row{position:relative;display:flex;gap:14px;padding:15px 16px;border-bottom:1px solid #f0f0f0;align-items:center;cursor:pointer}
-.row .thumb{width:66px;height:86px;border-radius:13px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed);flex:0 0 auto}
-.row h3{margin:0 0 5px;font-size:16px;line-height:1.3}.row p{margin:0;color:#777;font-size:13px;line-height:1.5}
-.row .dday{color:#c026d3;font-weight:900}.row .free{color:#111;font-weight:900}.row .go{margin-left:auto;color:#bbb;font-size:24px}
+.row{position:relative;display:flex;gap:18px;padding:20px 18px;border-bottom:1px solid #f0f0f0;align-items:center;cursor:pointer}
+.row .thumb{width:112px;height:146px;border-radius:13px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed);flex:0 0 auto}
+.row h3{margin:0 0 8px;font-size:23px;font-weight:900;line-height:1.3}.row p{margin:0;color:#444;font-size:17px;font-weight:700;line-height:1.65}
+.row .dday{color:#c026d3;font-weight:900;font-size:20px}.row .free{color:#111;font-weight:900}.row .go{margin-left:auto;color:#bbb;font-size:24px}
 .albums{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 18px;scrollbar-width:none}
 .albums::-webkit-scrollbar{display:none}
 .album{flex:0 0 min(78%,380px);scroll-snap-align:start;border:1.5px solid #f0e6f5;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(124,58,237,.08)}
@@ -89,11 +89,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .lang-row select{font:inherit;padding:10px;border:1.5px solid #e9d5ff;border-radius:12px;background:#fdf2f8;min-width:170px}
 .empty{padding:26px 22px;color:#888}
 .rank-wrap{margin:18px 16px 4px;border:1.5px solid #f5d0fe;border-radius:22px;padding:16px;background:linear-gradient(160deg,#fdf2f8,#fff)}
-.rank-wrap h2{margin:0;font-size:22px}.rank-sub{color:#888;font-size:12px;line-height:1.6;margin:6px 0 10px}
+.rank-wrap h2{margin:0;font-size:28px;font-weight:900}.rank-sub{color:#888;font-size:12px;line-height:1.6;margin:6px 0 10px}
 .rank-row{position:relative;display:flex;gap:12px;align-items:center;padding:11px 4px;border-top:1px solid #f3e8f7;cursor:pointer}
 .rank-num{font-size:24px;font-weight:900;color:#c026d3;width:58px;text-align:center;white-space:nowrap}
-.rank-row img{width:46px;height:60px;border-radius:10px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed)}
-.rank-row h3{margin:0;font-size:15px}.rank-row p{margin:3px 0 0;color:#777;font-size:12px}
+.rank-row img{width:72px;height:94px;border-radius:10px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed)}
+.rank-row h3{margin:0;font-size:20px;font-weight:900}.rank-row p{margin:4px 0 0;color:#444;font-size:16px;font-weight:700;line-height:1.55}
 .up{color:#e11d48;font-weight:900}.down{color:#2563eb;font-weight:900}.same{color:#999;font-weight:800}
 .cheer,.interest{margin-left:auto;cursor:pointer;border:1.5px solid #f0abfc;background:#fff;color:#a21caf;font-weight:900;border-radius:999px;padding:8px 11px;white-space:nowrap}
 .cheer.done,.interest.done{background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff;border-color:transparent}
@@ -110,6 +110,50 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .detail-hero-wrap.rank-silver,.detail-hero-wrap.rank-bronze{border-radius:0;overflow:hidden}
 .sharebtn{width:100%;margin-top:12px;border:0;border-radius:14px;padding:13px;background:#111;color:#fff;font-weight:900}
 
+.top-ticket{padding:20px 22px 0}.top-ticket h1{margin:0;font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-1px}.top-ticket p{margin:6px 0 0;font-size:18px;font-weight:800;color:#a21caf}
+.detail-page{padding:0 0 110px}.detail-page .hero{width:100%;max-height:62vh;object-fit:cover;object-position:center 22%;display:block;background:linear-gradient(150deg,#ff2e88,#7c3aed)}
+.backbtn{margin:16px 18px 0;border:0;background:#111;color:#fff;font-weight:900;font-size:18px;padding:13px 20px;border-radius:999px}
+.detail-page .detail-body{padding:24px 22px 30px;max-width:900px;margin:0 auto}.detail-page h2{font-size:clamp(34px,6vw,54px);font-weight:900;line-height:1.15}
+.info-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:22px 0}@media(min-width:700px){.info-grid{grid-template-columns:1fr 1fr}}
+.info-box{border:2px solid #f5d0fe;background:#fdf2f8;border-radius:20px;padding:18px}.info-box small{display:block;color:#a21caf;font-weight:900;font-size:15px;margin-bottom:6px}.info-box b{font-size:24px;line-height:1.35}
+.country-card{border:2px solid #ececf1;border-radius:20px;padding:18px;margin:12px 0}.country-card h3{margin:0 0 8px;font-size:26px;font-weight:900}.country-card p{margin:0;font-size:19px;font-weight:800;line-height:1.7;color:#333}
+.ticket-sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:40;width:min(920px,calc(100% - 28px));display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ticket-go{font-size:32px!important;padding:26px 18px!important}
+.goods-go.big{display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;color:#a21caf;font-weight:900;font-size:32px;padding:26px 18px;border:3px solid #e879f9;border-radius:20px;margin:0;box-shadow:0 14px 32px rgba(192,38,211,.25)}
+.goods-go.big.disabled{color:#aaa;border-color:#ddd;box-shadow:none;pointer-events:none}
+@media(max-width:560px){.ticket-go,.goods-go.big{font-size:24px!important;padding:22px 10px!important}}
+.lang-radio{display:flex;align-items:center;gap:12px;padding:15px 4px;border-bottom:1px solid #f0f0f0;font-size:19px;font-weight:800;cursor:pointer}.lang-radio input{width:22px;height:22px;accent-color:#c026d3}
+.lang-note{font-size:16px;font-weight:700;color:#666;line-height:1.6}
+/* Artist / concert titles: bold and large everywhere (2026-12-21) */
+.slide h2{font-size:clamp(38px,6vw,62px);font-weight:900;line-height:1.12;letter-spacing:-1.2px}
+.slide .sub{font-size:22px;font-weight:900;line-height:1.4}
+.slide .fallback{font-size:52px;font-weight:900}
+.row h3{font-size:28px;font-weight:900;line-height:1.25;letter-spacing:-.6px}
+.row p{font-size:19px;font-weight:800}
+.rank-row h3{font-size:26px;font-weight:900;line-height:1.25;letter-spacing:-.5px}
+.rank-row p{font-size:19px;font-weight:800;line-height:1.5}
+.detail-page h2{font-size:clamp(42px,7vw,68px);font-weight:900;line-height:1.1;letter-spacing:-1.2px}
+.detail-body h2{font-weight:900}
+.album h3{font-size:25px;font-weight:900;line-height:1.3;letter-spacing:-.5px}
+.album .artist{font-size:27px;font-weight:900}
+@media(max-width:560px){.slide h2{font-size:38px}.slide .sub{font-size:20px}.row h3{font-size:25px}.rank-row h3{font-size:23px}.detail-page h2{font-size:42px}}
+.detail-page .info-box.date-box small{font-size:20px}
+.detail-page .info-box.date-box b{font-size:clamp(34px,5vw,46px);font-weight:900;line-height:1.25;letter-spacing:-.8px}
+.detail-page .info-box.ticket-date-box b{font-size:clamp(30px,4.5vw,40px);font-weight:900;line-height:1.25}
+.detail-page .country-card .country-date{font-size:clamp(28px,4vw,36px);font-weight:900;line-height:1.35;color:#111}
+@media(max-width:560px){.detail-page .info-box.date-box b{font-size:34px}.detail-page .info-box.ticket-date-box b{font-size:30px}.detail-page .country-card .country-date{font-size:28px}}
+.detail-page .info-box.venue-box small{font-size:20px}
+.detail-page .info-box.venue-box b{font-size:clamp(30px,4.5vw,40px);font-weight:900;line-height:1.3;letter-spacing:-.6px}
+.detail-page .country-card .country-place{font-size:clamp(26px,4vw,34px);font-weight:900;line-height:1.35;color:#111}
+@media(max-width:560px){.detail-page .info-box.venue-box b{font-size:30px}.detail-page .country-card .country-place{font-size:26px}}
+.detail-page .venue-address{margin:10px 0 0;font-size:clamp(20px,3vw,26px);font-weight:800;line-height:1.45;color:#333}
+.our-link-btn{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#ff2e88,#7c3aed);color:#fff;font-weight:900;font-size:clamp(26px,4vw,36px);padding:26px 18px;border-radius:20px;margin:22px 0 6px;box-shadow:0 14px 32px rgba(255,46,136,.35);text-decoration:none}
+/* Ticketing button on top, half-size official goods-shop button below it (2026-12-21) */
+.ticket-sticky{display:flex;flex-direction:column;align-items:center;gap:10px}
+.ticket-sticky .ticket-go{width:100%}
+.ticket-sticky .goods-go.big{width:50%;font-size:18px;padding:14px 10px;border-radius:16px}
+@media(max-width:560px){.ticket-sticky .goods-go.big{font-size:16px!important;padding:13px 8px!important}}
+.detail-page{padding-bottom:190px}
 /* live traffic counter (피클 2026-12-21) */
 .rank-counts{color:#a21caf;font-weight:700}
 .rank-row p .rank-counts{font-size:11.5px}
@@ -149,24 +193,26 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 <p id="loginSetup" style="color:#b45309;font-weight:700;line-height:1.5"></p></div></div>
 <script>
 const fmt=d=>d.replaceAll('-','.');
-const CODES=['ALL','ASIA','EUROPE','NORTH_AMERICA','SOUTH_AMERICA','OCEANIA','AFRICA'];
-const CONT_IMG={ASIA:'assets/continents/asia-korean-peninsula.svg',EUROPE:'assets/continents/europe.svg',NORTH_AMERICA:'assets/continents/north-america.svg',SOUTH_AMERICA:'assets/continents/south-america.svg',OCEANIA:'assets/continents/oceania.svg',AFRICA:'assets/continents/africa.svg'};
+const CODES=['ASIA','EUROPE','NORTH_AMERICA','SOUTH_AMERICA','OCEANIA'];
+const CONT_IMG={ASIA:'assets/continents/asia-korean-peninsula.svg',EUROPE:'assets/continents/europe.svg',NORTH_AMERICA:'assets/continents/north-america.svg',SOUTH_AMERICA:'assets/continents/south-america.svg',OCEANIA:'assets/continents/oceania.svg'};
 const LANGUAGES=[['en','English'],['ko','한국어'],['ja','日本語'],['vi','Tiếng Việt'],['zh','中文'],['es','Español'],['th','ไทย'],['id','Bahasa Indonesia']];
 const I18N={
-en:{language:'Language',langTitle:'Language by Continent',concerts:'Concerts',albums:'Albums',concertsSub:'Official ticket links',albumsSub:'Released albums · Buy by continent',byContinent:'Concerts by Continent',byContinentSub:'Tap a continent — its page opens with ticketing D-Day order on top',free:'FREE',global:'Global',allConcerts:'All concerts · Ticketing D-Day order',noUpcoming:'No upcoming concerts',noContinent:'No concerts on this continent yet.',date:'Date',venue:'Venue',continent:'Continent',goods:'Official Goods Shop',ticketing:'Ticketing Go',apply:'Apply Go',released:'Released',mostImminent:'Most Imminent Ticketing',onSale:'On sale',openingSoon:'Opening Soon',sortTicketing:'Ticketing',sortShow:'Show Date',nowOnSale:'Now On Sale',rankTitle:'🔥 Live Concert Interest Ranking',rankSub:'Live ranking from every visitor: concert link clicks (ticketing · goods) ×3 + ?c= deep-link views ×1 + Google sign-in interest checks ×5 (one per account per concert). When all counts are 0, ticketing / show date imminence breaks the tie. Refreshes every minute.',linkClicks:'Link clicks',views:'Views',interests:'Interest',rankUpdated:'Updated',cheer:'Cheer',cheerDevice:'This device',cheered:'Cheered today',myCheer:'my interest check',interest:'Mark interest',interested:'Interest marked',shareRank:'Share ranking — help your idol climb!',loginTitle:'Sign in with Google',loginBody:'Browsing concerts and ticket links is free without signing in. Sign in only to mark interest — one check per concert per account, so it cannot be pressed over and over.',loginSetup:'Google sign-in setup is not finished yet. Interest checks open after setup.',loginClose:'Close',interestLogin:'☐ Interest (Google sign-in)',rankMore:'Show more',rankLess:'Show less',dday:'Ticketing Opens',show:'Show',ALL:'Global',ASIA:'Asia',EUROPE:'Europe',NORTH_AMERICA:'North America',SOUTH_AMERICA:'South America',OCEANIA:'Oceania',AFRICA:'Africa'},
-ko:{language:'언어',langTitle:'대륙별 언어 설정',concerts:'공연',albums:'앨범',concertsSub:'공식 예매 링크',albumsSub:'출시된 앨범 · 대륙별 구매',byContinent:'대륙별 공연',byContinentSub:'대륙을 누르면 그 페이지 맨 위가 티켓팅 D-Day 순입니다',free:'무료',global:'글로벌',allConcerts:'전체 공연 · 티켓팅 D-Day 순',noUpcoming:'예정 공연 없음',noContinent:'이 대륙 공연이 아직 없습니다.',date:'일정',venue:'장소',continent:'대륙',goods:'공식 굿즈샵',ticketing:'티켓팅 Go',apply:'신청 Go',released:'출시',mostImminent:'가장 임박한 티켓팅',onSale:'판매 중',openingSoon:'오픈 예정',sortTicketing:'티켓팅 기준',sortShow:'공연일 기준',nowOnSale:'판매 중 공연',rankTitle:'🔥 실시간 관심공연 전체 순위',rankSub:'모든 방문자의 공연 링크 이동(예매·굿즈) ×3 + ?c= 유입 조회 ×1 + 구글 로그인 관심 체크 ×5(계정당 공연 1회)를 실시간 합산한 순위입니다. 수치가 모두 0이면 티켓팅·공연일 임박도로 순서를 정합니다. 1분마다 새로 계산합니다.',linkClicks:'링크클릭',views:'조회',interests:'관심',rankUpdated:'업데이트',cheer:'응원하기',cheerDevice:'이 기기',cheered:'오늘 응원 완료',myCheer:'내 관심 체크',interest:'관심 체크',interested:'관심 표시 완료',shareRank:'순위 공유하기 — 내 아이돌 순위 올리자!',loginTitle:'구글 로그인',loginBody:'공연 정보 보기와 예매 링크는 로그인 없이 다 됩니다. 관심 체크에만 구글 로그인이 필요해요. 계정당 공연 1회만 체크돼서 계속 누를 수 없습니다.',loginSetup:'구글 로그인 설정이 아직 안 끝났어요. 설정 후 관심 체크가 열립니다.',loginClose:'닫기',interestLogin:'☐ 관심 체크 (구글 로그인)',rankMore:'더보기',rankLess:'접기',dday:'티켓팅 오픈',show:'공연',ALL:'글로벌',ASIA:'아시아',EUROPE:'유럽',NORTH_AMERICA:'북아메리카',SOUTH_AMERICA:'남아메리카',OCEANIA:'오세아니아',AFRICA:'아프리카'},
-ja:{language:'言語',langTitle:'大陸別言語設定',rankSub:'全訪問者の公演リンク移動(予約・グッズ)×3 + ?c= 流入閲覧×1 + Googleログインの関心チェック×5(1アカウント1回)をリアルタイム合算した順位です。すべて0のときはチケット・公演日の近さで並びます。1分ごとに更新します。',linkClicks:'リンククリック',views:'閲覧',interests:'関心',concerts:'公演',albums:'アルバム',byContinent:'大陸別公演',free:'無料',global:'グローバル',ticketing:'チケット Go',apply:'申込 Go',mostImminent:'最も近いチケット販売',onSale:'販売中',ALL:'グローバル',ASIA:'アジア',EUROPE:'ヨーロッパ',NORTH_AMERICA:'北アメリカ',SOUTH_AMERICA:'南アメリカ',OCEANIA:'オセアニア',AFRICA:'アフリカ'},
-vi:{language:'Ngôn ngữ',langTitle:'Ngôn ngữ theo châu lục',rankSub:'Xếp hạng thời gian thực từ mọi khách truy cập: nhấp link vé · goods ×3 + lượt xem từ ?c= ×1 + quan tâm sau khi đăng nhập Google ×5 (mỗi tài khoản 1 lần cho mỗi concert). Khi tất cả bằng 0, thứ tự theo ngày mở bán / ngày diễn gần nhất. Cập nhật mỗi phút.',linkClicks:'Nhấp link',views:'Lượt xem',interests:'Quan tâm',concerts:'Concert',albums:'Album',byContinent:'Concert theo châu lục',free:'MIỄN PHÍ',global:'Toàn cầu',ticketing:'Mua vé Go',apply:'Đăng ký Go',mostImminent:'Vé sắp mở bán nhất',onSale:'Đang bán',ALL:'Toàn cầu',ASIA:'Châu Á',EUROPE:'Châu Âu',NORTH_AMERICA:'Bắc Mỹ',SOUTH_AMERICA:'Nam Mỹ',OCEANIA:'Châu Đại Dương',AFRICA:'Châu Phi'},
-zh:{language:'语言',langTitle:'按大洲设置语言',rankSub:'根据所有访客实时累计排名：演出链接跳转（购票·周边）×3 + ?c= 带来的浏览×1 + Google 登录后的关注勾选×5（每账号每演出1次）。全部为0时按开票／演出日期临近排序。每分钟刷新。',linkClicks:'链接点击',views:'浏览',interests:'关注',concerts:'演唱会',albums:'专辑',byContinent:'按大洲查看演唱会',free:'免费',global:'全球',ticketing:'购票 Go',apply:'申请 Go',mostImminent:'最临近的购票',onSale:'售票中',ALL:'全球',ASIA:'亚洲',EUROPE:'欧洲',NORTH_AMERICA:'北美洲',SOUTH_AMERICA:'南美洲',OCEANIA:'大洋洲',AFRICA:'非洲'},
-es:{language:'Idioma',langTitle:'Idioma por continente',rankSub:'Ranking en vivo de todos los visitantes: clics en enlaces (entradas · merchandise) ×3 + vistas por ?c= ×1 + interés con Google (1 por cuenta y concierto) ×5. Si todo es 0, ordena por proximidad de apertura / fecha de show. Se actualiza cada minuto.',linkClicks:'Clics enlace',views:'Vistas',interests:'Interés',concerts:'Conciertos',albums:'Álbumes',byContinent:'Conciertos por continente',free:'GRATIS',global:'Global',ticketing:'Entradas Go',apply:'Solicitar Go',mostImminent:'Entradas más próximas',onSale:'En venta',ALL:'Global',ASIA:'Asia',EUROPE:'Europa',NORTH_AMERICA:'América del Norte',SOUTH_AMERICA:'América del Sur',OCEANIA:'Oceanía',AFRICA:'África'},
-th:{language:'ภาษา',langTitle:'ภาษาตามทวีป',rankSub:'อันดับเรียลไทม์จากผู้เข้าชมทุกคน: คลิก ลิงก์ (ตั๋ว · ของที่ระลึก) ×3 + การดูจาก ?c= ×1 + กดสนใจหลังเข้าสู่ระบบ Google ×5 (บัญชีละ 1 ครั้งต่อคอนเสิร์ต) หากเป็น 0 ทั้งหมด เรียงตามวันเปิดขาย / วันแสดงที่ใกล้ที่สุด อัปเดตทุกนาที',linkClicks:'คลิก ลิงก์',views:'การดู',interests:'สนใจ',concerts:'คอนเสิร์ต',albums:'อัลบั้ม',byContinent:'คอนเสิร์ตตามทวีป',free:'ฟรี',global:'ทั่วโลก',ticketing:'ซื้อบัตร Go',apply:'สมัคร Go',ALL:'ทั่วโลก',ASIA:'เอเชีย',EUROPE:'ยุโรป',NORTH_AMERICA:'อเมริกาเหนือ',SOUTH_AMERICA:'อเมริกาใต้',OCEANIA:'โอเชียเนีย',AFRICA:'แอฟริกา'},
-id:{language:'Bahasa',langTitle:'Bahasa per Benua',rankSub:'Peringkat real-time dari semua pengunjung: klik tautan (tiket · merchandise) ×3 + kunjungan ?c= ×1 + minat via login Google ×5 (1 per akun per konser). Jika semua 0, diurutkan dari jadwal tiket / tanggal konser terdekat. Diperbarui tiap menit.',linkClicks:'Klik tautan',views:'Dilihat',interests:'Minat',concerts:'Konser',albums:'Album',byContinent:'Konser per Benua',free:'GRATIS',global:'Global',ticketing:'Beli Tiket Go',apply:'Daftar Go',ALL:'Global',ASIA:'Asia',EUROPE:'Eropa',NORTH_AMERICA:'Amerika Utara',SOUTH_AMERICA:'Amerika Selatan',OCEANIA:'Oseania',AFRICA:'Afrika'}};
-let continentLang={ALL:'en',ASIA:'en',EUROPE:'en',NORTH_AMERICA:'en',SOUTH_AMERICA:'en',OCEANIA:'en',AFRICA:'en'};
+en:{language:'Language',langTitle:'Language by Continent',concerts:'Concerts',albums:'Albums',concertsSub:'Official ticket links',albumsSub:'Released albums · Buy by continent',byContinent:'Concerts by Continent',byContinentSub:'Tap a continent — its page opens with ticketing D-Day order on top',free:'FREE',global:'Global',allConcerts:'All concerts · Ticketing D-Day order',noUpcoming:'No upcoming concerts',noContinent:'No concerts on this continent yet.',date:'Date',venue:'Venue',continent:'Continent',goods:'Official Goods Shop',ticketing:'Ticketing Go',ourLink:'🎟 Go to Ticketing Site',apply:'Apply Go',released:'Released',mostImminent:'Most Imminent Ticketing',onSale:'On sale',openingSoon:'Opening Soon',sortTicketing:'🎟 Ticketing',sortShow:'🎤 Show',topTicket:'🎟 Ticketing D-1 First',topTicketSub:'Ticketing opening soonest — right at the top',back:'← Back',countryNotice:'Country-by-country notice',checkOfficial:'Check the official notice for each country for exact dates and venue.',ticketDate:'Ticketing date',nowOnSale:'Now On Sale',rankTitle:'🔥 Live Concert Interest Ranking',rankSub:'Live ranking from every visitor: concert link clicks (ticketing · goods) ×3 + ?c= deep-link views ×1 + Google sign-in interest checks ×5 (one per account per concert). When all counts are 0, ticketing / show date imminence breaks the tie. Refreshes every minute.',linkClicks:'Link clicks',views:'Views',interests:'Interest',rankUpdated:'Updated',cheer:'Cheer',cheered:'Cheered today',myCheer:'my interest check',interest:'Mark interest',interested:'Interest marked',shareRank:'Share ranking — help your idol climb!',loginTitle:'Sign in with Google',loginBody:'Browsing concerts and ticket links is free without signing in. Sign in only to mark interest — one check per concert per account, so it cannot be pressed over and over.',loginSetup:'Google sign-in setup is not finished yet. Interest checks open after setup.',loginClose:'Close',interestLogin:'☐ Interest (Google sign-in)',rankMore:'Show more',rankLess:'Show less',dday:'Ticketing Opens',show:'Show',ALL:'Global',ASIA:'Asia',EUROPE:'Europe',NORTH_AMERICA:'North America',SOUTH_AMERICA:'South America',OCEANIA:'Oceania'},
+ko:{language:'언어',langTitle:'대륙별 언어 설정',concerts:'콘서트',albums:'앨범',concertsSub:'공식 예매 링크',albumsSub:'출시된 앨범 · 대륙별 구매',byContinent:'대륙별 공연',byContinentSub:'대륙을 누르면 그 페이지 맨 위가 티켓팅 D-Day 순입니다',free:'무료',global:'글로벌',allConcerts:'전체 공연 · 티켓팅 D-Day 순',noUpcoming:'예정 공연 없음',noContinent:'이 대륙 공연이 아직 없습니다.',date:'일정',venue:'장소',continent:'대륙',goods:'공식 굿즈샵',ticketing:'티켓팅 Go',ourLink:'🎟 티켓팅 사이트로 이동',apply:'신청 Go',released:'출시',mostImminent:'가장 임박한 티켓팅',onSale:'판매 중',openingSoon:'오픈 예정',sortTicketing:'🎟 티켓팅',sortShow:'🎤 공연',topTicket:'🎟 티켓팅 D-1 먼저',topTicketSub:'티켓팅 가장 임박한 공연부터 맨 위에',back:'← 뒤로',countryNotice:'국가별 별도 공지',checkOfficial:'국가마다 날짜·장소가 다르니 각 국가 공식 공지를 꼭 확인하세요.',ticketDate:'티켓팅 날짜',nowOnSale:'판매 중 공연',rankTitle:'🔥 실시간 관심공연 전체 순위',rankSub:'모든 방문자의 공연 링크 이동(예매·굿즈) ×3 + ?c= 유입 조회 ×1 + 구글 로그인 관심 체크 ×5(계정당 공연 1회)를 실시간 합산한 순위입니다. 수치가 모두 0이면 티켓팅·공연일 임박도로 순서를 정합니다. 1분마다 새로 계산합니다.',linkClicks:'링크클릭',views:'조회',interests:'관심',rankUpdated:'업데이트',cheer:'응원하기',cheered:'오늘 응원 완료',myCheer:'내 관심 체크',interest:'관심 체크',interested:'관심 표시 완료',shareRank:'순위 공유하기 — 내 아이돌 순위 올리자!',loginTitle:'구글 로그인',loginBody:'공연 정보 보기와 예매 링크는 로그인 없이 다 됩니다. 관심 체크에만 구글 로그인이 필요해요. 계정당 공연 1회만 체크돼서 계속 누를 수 없습니다.',loginSetup:'구글 로그인 설정이 아직 안 끝났어요. 설정 후 관심 체크가 열립니다.',loginClose:'닫기',interestLogin:'☐ 관심 체크 (구글 로그인)',rankMore:'더보기',rankLess:'접기',dday:'티켓팅 오픈',show:'공연',ALL:'글로벌',ASIA:'아시아',EUROPE:'유럽',NORTH_AMERICA:'북아메리카',SOUTH_AMERICA:'남아메리카',OCEANIA:'오세아니아'},
+ja:{language:'言語',rankSub:'全訪問者の公演リンク移動(予約・グッズ)×3 + ?c= 流入閲覧×1 + Googleログインの関心チェック×5(1アカウント1回)をリアルタイム合算した順位です。すべて0のときはチケット・公演日の近さで並びます。1分ごとに更新します。',linkClicks:'リンククリック',views:'閲覧',interests:'関心',langTitle:'大陸別言語設定',concerts:'公演',albums:'アルバム',byContinent:'大陸別公演',free:'無料',global:'グローバル',ticketing:'チケット Go',apply:'申込 Go',mostImminent:'最も近いチケット販売',onSale:'販売中',ALL:'グローバル',ASIA:'アジア',EUROPE:'ヨーロッパ',NORTH_AMERICA:'北アメリカ',SOUTH_AMERICA:'南アメリカ',OCEANIA:'オセアニア'},
+vi:{language:'Ngôn ngữ',rankSub:'Xếp hạng thời gian thực từ mọi khách truy cập: nhấp link vé · goods ×3 + lượt xem từ ?c= ×1 + quan tâm sau khi đăng nhập Google ×5 (mỗi tài khoản 1 lần cho mỗi concert). Khi tất cả bằng 0, thứ tự theo ngày mở bán / ngày diễn gần nhất. Cập nhật mỗi phút.',linkClicks:'Nhấp link',views:'Lượt xem',interests:'Quan tâm',langTitle:'Ngôn ngữ theo châu lục',concerts:'Concert',albums:'Album',byContinent:'Concert theo châu lục',free:'MIỄN PHÍ',global:'Toàn cầu',ticketing:'Mua vé Go',apply:'Đăng ký Go',mostImminent:'Vé sắp mở bán nhất',onSale:'Đang bán',ALL:'Toàn cầu',ASIA:'Châu Á',EUROPE:'Châu Âu',NORTH_AMERICA:'Bắc Mỹ',SOUTH_AMERICA:'Nam Mỹ',OCEANIA:'Châu Đại Dương'},
+zh:{language:'语言',rankSub:'根据所有访客实时累计排名：演出链接跳转（购票·周边）×3 + ?c= 带来的浏览×1 + Google 登录后的关注勾选×5（每账号每演出1次）。全部为0时按开票／演出日期临近排序。每分钟刷新。',linkClicks:'链接点击',views:'浏览',interests:'关注',langTitle:'按大洲设置语言',concerts:'演唱会',albums:'专辑',byContinent:'按大洲查看演唱会',free:'免费',global:'全球',ticketing:'购票 Go',apply:'申请 Go',mostImminent:'最临近的购票',onSale:'售票中',ALL:'全球',ASIA:'亚洲',EUROPE:'欧洲',NORTH_AMERICA:'北美洲',SOUTH_AMERICA:'南美洲',OCEANIA:'大洋洲'},
+es:{language:'Idioma',rankSub:'Ranking en vivo de todos los visitantes: clics en enlaces (entradas · merchandise) ×3 + vistas por ?c= ×1 + interés con Google (1 por cuenta y concierto) ×5. Si todo es 0, ordena por proximidad de apertura / fecha de show. Se actualiza cada minuto.',linkClicks:'Clics enlace',views:'Vistas',interests:'Interés',langTitle:'Idioma por continente',concerts:'Conciertos',albums:'Álbumes',byContinent:'Conciertos por continente',free:'GRATIS',global:'Global',ticketing:'Entradas Go',apply:'Solicitar Go',mostImminent:'Entradas más próximas',onSale:'En venta',ALL:'Global',ASIA:'Asia',EUROPE:'Europa',NORTH_AMERICA:'América del Norte',SOUTH_AMERICA:'América del Sur',OCEANIA:'Oceanía'},
+th:{language:'ภาษา',rankSub:'อันดับเรียลไทม์จากผู้เข้าชมทุกคน: คลิก ลิงก์ (ตั๋ว · ของที่ระลึก) ×3 + การดูจาก ?c= ×1 + กดสนใจหลังเข้าสู่ระบบ Google ×5 (บัญชีละ 1 ครั้งต่อคอนเสิร์ต) หากเป็น 0 ทั้งหมด เรียงตามวันเปิดขาย / วันแสดงที่ใกล้ที่สุด อัปเดตทุกนาที',linkClicks:'คลิก ลิงก์',views:'การดู',interests:'สนใจ',langTitle:'ภาษาตามทวีป',concerts:'คอนเสิร์ต',albums:'อัลบั้ม',byContinent:'คอนเสิร์ตตามทวีป',free:'ฟรี',global:'ทั่วโลก',ticketing:'ซื้อบัตร Go',apply:'สมัคร Go',ALL:'ทั่วโลก',ASIA:'เอเชีย',EUROPE:'ยุโรป',NORTH_AMERICA:'อเมริกาเหนือ',SOUTH_AMERICA:'อเมริกาใต้',OCEANIA:'โอเชียเนีย'},
+id:{language:'Bahasa',rankSub:'Peringkat real-time dari semua pengunjung: klik tautan (tiket · merchandise) ×3 + kunjungan ?c= ×1 + minat via login Google ×5 (1 per akun per konser). Jika semua 0, diurutkan dari jadwal tiket / tanggal konser terdekat. Diperbarui tiap menit.',linkClicks:'Klik tautan',views:'Dilihat',interests:'Minat',langTitle:'Bahasa per Benua',concerts:'Konser',albums:'Album',byContinent:'Konser per Benua',free:'GRATIS',global:'Global',ticketing:'Beli Tiket Go',apply:'Daftar Go',ALL:'Global',ASIA:'Asia',EUROPE:'Eropa',NORTH_AMERICA:'Amerika Utara',SOUTH_AMERICA:'Amerika Selatan',OCEANIA:'Oseania'}};
+let continentLang={ASIA:'en',EUROPE:'en',NORTH_AMERICA:'en',SOUTH_AMERICA:'en',OCEANIA:'en'};
 try{continentLang={...continentLang,...JSON.parse(localStorage.getItem('kpop-norae-continent-lang')||'{}')}}catch(e){}
 let currentLang='en', concerts=[], albums=[], view='concert';
 let sortMode='ticketing';
 try{sortMode=localStorage.getItem('kpop-norae-sort')==='show'?'show':'ticketing'}catch(e){}
 const t=k=>(I18N[currentLang]&&I18N[currentLang][k])||I18N.en[k]||k;
+const COUNTRY_EN={'KOREA':'South Korea','SOUTH KOREA':'South Korea','UNITED STATES':'United States','UNITED KINGDOM':'United Kingdom','JAPAN':'Japan','NETHERLANDS':'Netherlands','GERMANY':'Germany','HONG KONG':'Hong Kong','FRANCE':'France','SINGAPORE':'Singapore','ITALY':'Italy','AUSTRALIA':'Australia','INDONESIA':'Indonesia','THAILAND':'Thailand','PHILIPPINES':'Philippines','SPAIN':'Spain','TAIWAN':'Taiwan','BELGIUM':'Belgium','CANADA':'Canada','VIETNAM':'Vietnam','SWEDEN':'Sweden','DENMARK':'Denmark','MEXICO':'Mexico','COLOMBIA':'Colombia','CHILE':'Chile','BRAZIL':'Brazil','MALAYSIA':'Malaysia','POLAND':'Poland','AUSTRIA':'Austria','한국':'South Korea','독일':'Germany','프랑스':'France','영국':'United Kingdom','네덜란드':'Netherlands','이탈리아':'Italy','스페인':'Spain','벨기에':'Belgium','스웨덴':'Sweden','덴마크':'Denmark','폴란드':'Poland','오스트리아':'Austria','일본':'Japan','베트남':'Vietnam','싱가포르':'Singapore','홍콩':'Hong Kong','태국':'Thailand','필리핀':'Philippines','대만':'Taiwan','말레이시아':'Malaysia','호주':'Australia','미국':'United States','캐나다':'Canada','멕시코':'Mexico','콜롬비아':'Colombia','칠레':'Chile','브라질':'Brazil','인도네시아':'Indonesia'};
+const countryName=v=>String(v||'').split('·').map(x=>{const k=x.trim();return COUNTRY_EN[k]||COUNTRY_EN[k.toUpperCase()]||k;}).join(' · ');
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 
 // Google sign-in is ONLY for interest checks. Browsing concert info and opening links never requires login.
@@ -174,10 +220,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
 // 0-cost public counter (Google Apps Script + Google Sheets, all visitors share the same counts)
 const COUNTER_URL='https://script.google.com/macros/s/AKfycbznlRpHH-gLMiqjZYnOjipnGPz0DItsll3c1KgIh9dB554CdZsk9EjcRGjxtNJxM1GojQ/exec';
-const DATA_V='20261221b'; // bump on each deploy so a cached concerts/albums json never serves stale SBS/TXT data
+const DATA_V='20261222a'; // bump on each deploy so a cached concerts/albums json never serves stale data
 function randomSid(){try{const b=new Uint8Array(16);(window.crypto||window.msCrypto).getRandomValues(b);return [...b].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return ('sid'+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,32);}}
 function sessionSid(){try{let s=sessionStorage.getItem('kpop-norae-sid');if(s&&/^[A-Za-z0-9_-]{16,64}$/.test(s))return s;s=randomSid();sessionStorage.setItem('kpop-norae-sid',s);return s;}catch(e){return'';}}
 let traffic={};
+
 let pendingInterestId=null;
 function googleHash(){try{return sessionStorage.getItem('kpop-norae-google-hash')||''}catch(e){return''}}
 async function hashSub(sub){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kpop-norae:'+sub));return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,32);}
@@ -211,20 +258,18 @@ function toggleInterest(id){
   try{localStorage.setItem('kpop-norae-interest-'+googleHash(),JSON.stringify(st))}catch(e){}
   const t0=trafficOf(id);
   traffic[id]={link_clicks:t0.link_clicks,deep_views:t0.deep_views,interest_count:Math.max(0,t0.interest_count+(on?1:-1))}; // optimistic local count
-  const y=window.scrollY;const wasOpen=detail.classList.contains('open');route();window.scrollTo({top:y});if(wasOpen)openDetail(id);
+  refreshNoScroll();
   counterHit('interest',id,on?1:-1,googleHash());
 }
-const kstDay=d=>{const x=new Date(new Date(d).toLocaleString('en-US',{timeZone:'Asia/Seoul'}));return Date.UTC(x.getFullYear(),x.getMonth(),x.getDate());};
-const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
 function ddayLabel(c){
   const now=new Date();
+  const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
+  const kstDay=d=>{const x=new Date(new Date(d).toLocaleString('en-US',{timeZone:'Asia/Seoul'}));return Date.UTC(x.getFullYear(),x.getMonth(),x.getDate());};
   const todayK=kstDay(now);
   if(c.ticket_next && new Date(c.ticket_next)>now){
     const days=Math.round((kstDay(c.ticket_next)-todayK)/864e5);
     return `${t('dday')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(c.ticket_next)}`;
   }
-  const sK=kstDay(c.start+'T00:00:00+09:00'), eK=kstDay((c.end||c.start)+'T00:00:00+09:00');
-  if(todayK>eK)return `${fmtD(c.end||c.start)} · Ended`;
   // explicit show dates (multi-stop tours): count down to the next remaining show
   if(Array.isArray(c.showDates)&&c.showDates.length){
     const next=[...c.showDates].sort().find(d=>kstDay(d+'T00:00:00+09:00')>=todayK);
@@ -232,9 +277,7 @@ function ddayLabel(c){
     const days=Math.round((kstDay(next+'T00:00:00+09:00')-todayK)/864e5);
     return `${t('show')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(next)}`;
   }
-  if(todayK<sK){const days=Math.round((sK-todayK)/864e5);return `${t('show')} D-${days} · ${fmtD(c.start)}`;}
-  if(Math.round((eK-sK)/864e5)<=6)return `${t('show')} D-Day · ${fmtD(c.start)}`; // consecutive multi-day run including today
-  return `${t('show')} · ${fmtD(c.start)}–${fmtD(c.end)}`; // ongoing multi-city tour without per-date list
+  return `${t('dday')} D-Day`;
 }
 function sortDDay(list){
   const now=new Date();
@@ -261,9 +304,9 @@ function carouselHtml(items){
     <div class="shade"></div>${crownHtml(c)}<div class="meta">
       <span class="badge">${esc(ddayLabel(c))}</span>${c.free?`<span class="badge free">${t('free')}</span>`:''}
       <h2>${esc(c.artist)}<br>${esc(c.title)}</h2>
-      <div class="sub">📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}<br>${fmt(c.start)} - ${fmt(c.end)}</div>
+      <div class="sub">📍 ${esc(countryName(c.country))} · ${esc(c.city)} · ${esc(c.venue)}<br>${fmt(c.start)} - ${fmt(c.end)}</div>
     </div>${interestBtn(c)}</article>`;
-  return `<section class="banner-wrap" aria-label="Ticketing D-Day order">
+  return `<section class="top-ticket"><h1>${t('topTicket')}</h1><p>${t('topTicketSub')}</p></section><section class="banner-wrap" aria-label="Ticketing D-Day order">
   <div class="carousel">${seq.map(slide).join('')}</div>
   ${items.length>1?`<button class="navbtn prev" data-nav="-1" aria-label="Previous">‹</button>
   <button class="navbtn next" data-nav="1" aria-label="Next">›</button>
@@ -277,14 +320,13 @@ function listHtml(items){
   <div class="row ${rankClass(c)}" data-concert="${esc(c.id)}" tabindex="0" role="button">${crownHtml(c)}
     ${c.image?`<img class="thumb" src="${esc(c.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;thumb&quot;></div>'">`:'<div class="thumb"></div>'}
     <div><h3>${esc(c.artist)} — ${esc(c.title)}</h3>
-    <p><span class="dday">${esc(ddayLabel(c))}</span>${c.free?` · <span class="free">${t('free')}</span>`:''}<br>${fmt(c.start)} ~ ${fmt(c.end)}<br>📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}</p></div>
+    <p><span class="dday">${esc(ddayLabel(c))}</span>${c.free?` · <span class="free">${t('free')}</span>`:''}<br>${fmt(c.start)} ~ ${fmt(c.end)}<br>📍 ${esc(countryName(c.country))} · ${esc(c.city)} · ${esc(c.venue)}</p></div>
     ${interestBtn(c)}<span class="go">›</span></div>`).join('')}</section>`;
 }
 function continentPicker(selected){
   const icon=(code,label,inner,cls='')=>`<button class="cont-icon ${cls} ${selected===code?'on':''}" data-continent="${code}"><span class="ic">${inner}</span><b>${label}</b>${byContinent(code).length?'':`<small>${t('noUpcoming')}</small>`}</button>`;
   return `<nav class="cont-row" aria-label="Choose a continent">
-    ${icon('ALL',t('global'),'🌐','global')}
-    ${CODES.slice(1).map(code=>icon(code,t(code),`<img src="${CONT_IMG[code]}" alt="${t(code)}">`)).join('')}
+    ${CODES.map(code=>icon(code,t(code),`<img src="${CONT_IMG[code]}" alt="${t(code)}">`)).join('')}
   </nav>`;
 }
 function catbar(){
@@ -295,11 +337,11 @@ function catbar(){
 function albumsHtml(){
   const now=new Date();
   const items=albums.filter(a=>new Date(a.release)<=now&&new Date(a.expires)>now).sort((a,b)=>new Date(b.release)-new Date(a.release));
-  const order=['Asia','Europe','North America','South America','Oceania','Africa','Global'];
-  const codeOf={'Asia':'ASIA','Europe':'EUROPE','North America':'NORTH_AMERICA','South America':'SOUTH_AMERICA','Oceania':'OCEANIA','Africa':'AFRICA','Global':'ALL'};
+  const order=['Asia','Europe','North America','South America','Oceania'];
+  const codeOf={'Asia':'ASIA','Europe':'EUROPE','North America':'NORTH_AMERICA','South America':'SOUTH_AMERICA','Oceania':'OCEANIA'};
   return `<section class="albums">${items.map(a=>{
     const groups={};(a.stores||[]).forEach(st=>{(groups[st.continent]=groups[st.continent]||[]).push(st)});
-    const stores=order.filter(c=>groups[c]).map(c=>`<h4>${t(codeOf[c])}</h4>`+groups[c].map(st=>`<a class="storebtn" href="${esc(st.url)}" target="_blank" rel="noopener"><span>${esc(st.country)} · ${esc(st.store)}<small>${esc(st.note||'')}</small></span><span>›</span></a>`).join('')).join('');
+    const stores=order.filter(c=>groups[c]).map(c=>`<h4>${t(codeOf[c])}</h4>`+groups[c].map(st=>`<a class="storebtn" href="${esc(st.url)}" target="_blank" rel="noopener"><span>${esc(countryName(st.country))} · ${esc(st.store)}<small>${esc(st.note||'')}</small></span><span>›</span></a>`).join('')).join('');
     return `<article class="album">${a.image?`<img class="cover" src="${esc(a.image)}" alt="${esc(a.artist)} ${esc(a.title)}" loading="lazy">`:''}
     <div class="body"><span class="kind">${esc(a.kind)}</span><h3><span class="artist">${esc(a.artist)}</span><br>${esc(a.title)}</h3>
     <p>${fmt(a.release)} ${t('released')}</p><div class="stores">${stores}</div></div></article>`}).join('')}</section>`;
@@ -312,13 +354,13 @@ function loadTraffic(){
   if(!COUNTER_URL)return Promise.resolve(traffic);
   return fetch(COUNTER_URL+'?op=all',{cache:'no-store'}).then(r=>r.json()).then(j=>{if(j&&j.counts)traffic=j.counts;return traffic;}).catch(()=>traffic);
 }
-function refreshNoScroll(){const y=window.scrollY;route();window.scrollTo({top:y});}
+function refreshNoScroll(){const h=location.hash||'';if(h.indexOf('#/concert/')===0){return;}const y=window.scrollY;route();window.scrollTo({top:y});}
 function syncInterest(id,active){
   const h=googleHash(); if(!h)return;
   const st=interestState();
   if(active)st[id]=true; else delete st[id];
   try{localStorage.setItem('kpop-norae-interest-'+h,JSON.stringify(st))}catch(e){}
-  if(detail.classList.contains('open')&&detailId===id&&document.querySelector('#detail [data-interest]')){const b=document.querySelector('#detail [data-interest]');if(b){b.classList.toggle('done',!!active);b.setAttribute('aria-pressed',active?'true':'false');b.textContent=active?'☑ '+t('interested'):(googleHash()?'☐ '+t('interest'):t('interestLogin'));}}
+  document.querySelectorAll('[data-interest="'+id+'"]').forEach(b=>{b.classList.toggle('done',!!active);b.setAttribute('aria-pressed',active?'true':'false');b.textContent=active?'☑ '+t('interested'):(googleHash()?'☐ '+t('interest'):t('interestLogin'));});
 }
 function counterHit(type,id,delta,uid){
   if(!COUNTER_URL||!id)return Promise.resolve(null);
@@ -386,8 +428,7 @@ function rankingHtml(){
     const cnt=cheers[c.id]?cheers[c.id].count:0;
     return `<div class="rank-row ${i===1?'rank-silver':i===2?'rank-bronze':''}" data-concert="${esc(c.id)}"${i>=7&&!rankExpanded?' style="display:none"':''}><div class="rank-num">${i===0?'👑1':i+1}</div>${i===0?'<span class="crown-big" aria-label="No.1">👑</span>':''}
     ${c.image?`<img src="${esc(c.image)}" alt="" loading="lazy" onerror="this.remove()">`:''}
-    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} · 📍 ${esc(c.country)} · ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}<br><span class="rank-counts">🔗 ${t('linkClicks')} ${_tr.link_clicks} · 👀 ${t('views')} ${_tr.deep_views} · ☑ ${t('interests')} ${_tr.interest_count}</span></p></div>
-    <button class="cheer ${done?'done':''}" data-cheer="${esc(c.id)}">${done?esc(t('cheered')):esc(t('cheer'))} · ${esc(t('cheerDevice'))} ${cnt}</button>
+    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} · 📍 ${esc(countryName(c.country))} · ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}<br><span class="rank-counts">🔗 ${t('linkClicks')} ${_tr.link_clicks} · 👀 ${t('views')} ${_tr.deep_views} · ☑ ${t('interests')} ${_tr.interest_count}</span></p></div>
     ${interestBtn(c)}</div>`;
   }).join('');
   try{localStorage.setItem('kpop-norae-rank-prev',JSON.stringify(Object.fromEntries(items.map((c,i)=>[c.id,i+1]))))}catch(e){}
@@ -396,23 +437,25 @@ function rankingHtml(){
 }
 function route(){
   const hash=location.hash||'#/';
+  const cm=hash.match(/^#\/concert\/(.+)$/);
+  if(cm){const c=concerts.find(x=>x.id===decodeURIComponent(cm[1]));if(c){currentLang=continentLang[(c.continents&&c.continents[0])||'ASIA']||'en';document.documentElement.lang=currentLang;document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));renderDetailPage(c);return;}}
   const m=hash.match(/^#\/continent\/([A-Z_]+)/);
   const code=m&&CODES.includes(m[1])?m[1]:null;
-  currentLang=continentLang[code||'ALL']||'en';
+  currentLang=code?continentLang[code]||'en':'en';
   document.documentElement.lang=currentLang;
   document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
   const app=document.getElementById('app');
   if(view==='album'&&!code){
-    app.innerHTML=carouselHtml(live())+continentPicker('ALL')+catbar()+albumsHtml();
+    app.innerHTML=carouselHtml(live())+continentPicker('')+catbar()+albumsHtml();
   }else if(code){
     const items=byContinent(code);
-    app.innerHTML=`<div class="page-title">${t(code)} ${t('concerts')}<small>${t('allConcerts')}</small></div>`
+    app.innerHTML=`<div class="page-title">${t('concerts')}<small>${t('allConcerts')}</small></div>`
       +carouselHtml(items)+continentPicker(code)
       +`<div class="sec-head"><h2>${t('concerts')}</h2>${sortBar()}</div>`+listHtml(sortList(items));
   }else{
     const soon=openingSoon(live());
     const homeList=sortMode==='show'?sortShow(live()):soon;
-    app.innerHTML=carouselHtml(live())+continentPicker('ALL')+catbar()+rankingHtml()
+    app.innerHTML=carouselHtml(live())+continentPicker('')+catbar()+rankingHtml()
       +`<div class="sec-head"><h2>${sortMode==='show'?t('concerts'):t('openingSoon')}</h2>${sortBar()}</div>`+listHtml(homeList);
   }
   bindCarousel();
@@ -442,24 +485,44 @@ function bindCarousel(){
   }));
 }
 const detail=document.getElementById('detail');
-function openDetail(id,imminent=false){
-  const c=concerts.find(x=>x.id===id); if(!c)return;
-  detailId=id;
-  document.getElementById('detailContent').innerHTML=`
-    <div class="detail-hero-wrap ${rankClass(c)}">${crownHtml(c)}${c.image?`<img class="hero" src="${esc(c.image)}" alt="${esc(c.artist)} ${esc(c.title)}">`:''}</div>
+function countryCards(c){
+  const countries=String(c.country||'').split('·').map(x=>x.trim()).filter(Boolean);
+  const cities=String(c.city||'').split(/→|·/).map(x=>x.trim()).filter(Boolean);
+  if(countries.length<=1)return '';
+  return `<h3 style="font-size:30px;font-weight:900;margin:28px 0 6px">${t('countryNotice')}</h3><p class="lang-note">${t('checkOfficial')}</p>`+
+   countries.map((co,i)=>`<div class="country-card"><h3>📍 ${esc(countryName(co))}</h3><p><span class="country-place">${esc(countryName(co))} · ${esc(cities[i]||c.city)} · ${esc(c.venue)}</span><br><span class="country-date">${fmt(c.start)} - ${fmt(c.end)}</span></p></div>`).join('');
+}
+function detailPageHtml(c,imminent=false){
+  return `<section class="detail-page">
+    <button class="backbtn" data-back="1">${t('back')}</button>
+    <div class="detail-hero-wrap ${rankClass(c)}" style="margin-top:16px">${crownHtml(c)}${c.image?`<img class="hero" src="${esc(c.image)}" alt="${esc(c.artist)} ${esc(c.title)}">`:''}</div>
     <div class="detail-body">
       ${imminent?`<span class="badge">🔥 ${t('mostImminent')}</span>`:''}<span class="badge">${esc(ddayLabel(c))}</span>${c.free?`<span class="badge free">${t('free')}</span>`:''}
       <h2>${esc(c.artist)}<br>${esc(c.title)}</h2>
-      <div class="info"><b>${t('date')}</b> ${fmt(c.start)} - ${fmt(c.end)}<br>
-      <b>${t('venue')}</b> 📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}<br>
-      <b>${t('continent')}</b> ${(c.continents||[]).map(x=>t(x)).join(' · ')}
-      ${c.sale_note?`<br>${esc(c.sale_note)}`:''}${c.note?`<br>${esc(c.note)}`:''}
-      <br><span style="color:#999;font-size:12px">${esc(c.image_source||'')}</span></div>
+      <div class="info-grid">
+        <div class="info-box date-box"><small>${t('date')}</small><b>${fmt(c.start)} - ${fmt(c.end)}</b></div>
+        <div class="info-box venue-box"><small>${t('venue')}</small><b>📍 ${esc(countryName(c.country))} · ${esc(c.city)} · ${esc(c.venue)}</b></div>
+        <div class="info-box ticket-date-box"><small>${t('ticketDate')}</small><b>${esc(ddayLabel(c))}</b></div>
+        <div class="info-box"><small>${t('continent')}</small><b>${(c.continents||[]).map(x=>t(x)).join(' · ')}</b></div>
+      </div>
+      <a class="our-link-btn" data-track-link="${esc(c.id)}" href="${esc(c.affiliate_link||c.link)}" target="_blank" rel="noopener">${t('ourLink')}</a>
+      ${countryCards(c)}
+      <p style="color:#999;font-size:14px;font-weight:700">${esc(c.image_source||'')}</p>
       ${interestBtn(c,'big')}
-      ${c.goods_link?`<a class="goods-go" data-track-link="${esc(c.id)}" href="${esc(c.goods_link)}" target="_blank" rel="noopener">${t('goods')} Go</a>`:''}
-      <a class="ticket-go" data-track-link="${esc(c.id)}" href="${esc(c.link)}" target="_blank" rel="noopener">${c.free?t('apply'):t('ticketing')}</a>
-    </div>`;
-  detail.classList.add('open');
+    </div>
+    <div class="ticket-sticky"><a class="ticket-go" data-track-link="${esc(c.id)}" href="${esc(c.affiliate_link||c.link)}" target="_blank" rel="noopener">🎟 ${c.free?t('apply'):t('ticketing')}</a>${c.goods_link?`<a class="goods-go big" data-track-link="${esc(c.id)}" href="${esc(c.goods_link)}" target="_blank" rel="noopener">🛍 ${t('goods')}</a>`:`<span class="goods-go big disabled" aria-disabled="true">🛍 ${t('goods')}</span>`}</div>
+  </section>`;
+}
+function openDetail(id,imminent=false){
+  const c=concerts.find(x=>x.id===id); if(!c)return;
+  const target='#/concert/'+encodeURIComponent(c.id);
+  if(location.hash!==target){location.hash=target;return;}
+  renderDetailPage(c,imminent);
+}
+function renderDetailPage(c,imminent=false){
+  detailId=c.id;
+  document.getElementById('app').innerHTML=detailPageHtml(c,imminent);
+  window.scrollTo({top:0});
   trackView(c.id);
 }
 /* deep links: https://kpop-norae.github.io/?c=taeyong · ?concert=taeyong · #taeyong · #/concert/taeyong */
@@ -483,7 +546,7 @@ function openDeepLink(){
   openDetail(c.id); return true;
 }
 function closeDetail(){
-  detail.classList.remove('open');detailId=null;
+  detail.classList.remove('open');
   let touched=false; const url=new URL(location.href);
   ['c','concert'].forEach(k=>{if(url.searchParams.has(k)){url.searchParams.delete(k);touched=true;}});
   const h=decodeURIComponent((location.hash||'').replace(/^#/,'')).replace(/^\//,'');
@@ -493,6 +556,7 @@ function closeDetail(){
 document.getElementById('detailClose').addEventListener('click',closeDetail);
 detail.addEventListener('click',e=>{if(e.target===detail)closeDetail()});
 document.addEventListener('click',e=>{
+  if(e.target.closest('[data-back]')){history.back();return;}
   const ib=e.target.closest('[data-interest]');
   if(ib){e.stopPropagation();const id=ib.dataset.interest;
     if(!googleHash()){openLoginGate(id);return;} // login only here; concert viewing/links stay open
@@ -513,7 +577,7 @@ document.addEventListener('click',e=>{
   const card=e.target.closest('[data-concert]'); if(card){openDetail(card.dataset.concert);return;}
   const cont=e.target.closest('[data-continent]');
   if(cont){view='concert';location.hash='#/continent/'+cont.dataset.continent;
-    setTimeout(()=>{const items=byContinent(cont.dataset.continent);if(items[0])openDetail(items[0].id,true);},60);return;}
+    return;}
   const cat=e.target.closest('[data-view]'); if(cat){view=cat.dataset.view;route();return;}
   const sb=e.target.closest('[data-sort]');
   if(sb){sortMode=sb.dataset.sort==='show'?'show':'ticketing';
@@ -526,9 +590,16 @@ document.getElementById('loginClose').addEventListener('click',()=>{pendingInter
 document.getElementById('loginGate').addEventListener('click',e=>{if(e.target.id==='loginGate'){pendingInterestId=null;e.target.classList.remove('open')}});
 const langSheet=document.getElementById('langSettings');
 function renderLangRows(){
-  document.getElementById('langRows').innerHTML=CODES.map(code=>`
-   <label class="lang-row"><b>${t(code)}</b><select data-continent-lang="${code}">
-   ${LANGUAGES.map(([v,n])=>`<option value="${v}" ${continentLang[code]===v?'selected':''}>${n}</option>`).join('')}</select></label>`).join('');
+  const hash=location.hash||'#/'; const m=hash.match(/^#\/continent\/([A-Z_]+)/); const cur=m&&CODES.includes(m[1])?m[1]:'ASIA';
+  const radios=LANGUAGES.map(([v,n])=>`<label class="lang-radio"><input type="radio" name="hub-lang" value="${v}" ${continentLang[cur]===v?'checked':''}><span>${n} - ${v.toUpperCase()}</span></label>`).join('');
+  document.getElementById('langRows').innerHTML=`<p class="lang-note">${t(cur)} · ${t('language')}</p>${radios}<h3 style="font-size:22px;font-weight:900;margin:24px 0 4px">${t('langTitle')}</h3>`+CODES.map(code=>`
+   <label class="lang-row"><b style="font-size:19px">${t(code)}</b><select data-continent-lang="${code}">
+   ${LANGUAGES.map(([v,n])=>`<option value="${v}" ${continentLang[code]===v?'selected':''}>${n} - ${v.toUpperCase()}</option>`).join('')}</select></label>`).join('');
+  document.querySelectorAll('input[name="hub-lang"]').forEach(r=>r.addEventListener('change',()=>{
+    continentLang[cur]=r.value;
+    try{localStorage.setItem('kpop-norae-continent-lang',JSON.stringify(continentLang))}catch(e){}
+    route();renderLangRows();
+  }));
   document.querySelectorAll('[data-continent-lang]').forEach(sel=>sel.addEventListener('change',()=>{
     continentLang[sel.dataset.continentLang]=sel.value;
     try{localStorage.setItem('kpop-norae-continent-lang',JSON.stringify(continentLang))}catch(e){}
@@ -538,7 +609,7 @@ function renderLangRows(){
 document.getElementById('langBtn').addEventListener('click',()=>{renderLangRows();langSheet.classList.add('open')});
 document.getElementById('langClose').addEventListener('click',()=>langSheet.classList.remove('open'));
 langSheet.addEventListener('click',e=>{if(e.target===langSheet)langSheet.classList.remove('open')});
-setInterval(()=>{loadTraffic().then(()=>{if(view==='concert'&&!(location.hash||'').includes('continent'))route();});},60000);
+setInterval(()=>{loadTraffic().then(()=>{const h=location.hash||'';if(view==='concert'&&!h.includes('continent')&&h.indexOf('#/concert/')!==0)route();});},60000);
 Promise.all([fetch('concerts.json?v='+DATA_V,{cache:'no-store'}).then(r=>r.json()),fetch('albums.json?v='+DATA_V,{cache:'no-store'}).then(r=>r.json()),loadTraffic()])
  .then(([c,a])=>{concerts=c;albums=a;route();openDeepLink();});
 </script></body></html>
