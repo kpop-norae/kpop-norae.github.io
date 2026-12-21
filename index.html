@@ -60,8 +60,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .sortbar{display:flex;gap:6px}
 .sortbtn{border:1.5px solid #ececf1;background:#fff;color:#777;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800}
 .sortbtn.on{border-color:transparent;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff;box-shadow:0 6px 16px rgba(192,38,211,.25)}
-.list{display:grid;grid-template-columns:1fr;gap:0;padding:8px 6px}
-@media(min-width:760px){.list{grid-template-columns:1fr 1fr}.carousel{padding-inline:13%}.slide{flex-basis:min(74%,860px)}.banner-count{right:calc(13% + 16px)}}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:8px 6px}
+@media(min-width:760px){.list{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.carousel{padding-inline:13%}.slide{flex-basis:min(74%,860px)}.banner-count{right:calc(13% + 16px)}}
 .row{display:flex;gap:14px;padding:15px 16px;border-bottom:1px solid #f0f0f0;align-items:center;cursor:pointer}
 .row .thumb{width:66px;height:86px;border-radius:13px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed);flex:0 0 auto}
 .row h3{margin:0 0 5px;font-size:16px;line-height:1.3}.row p{margin:0;color:#777;font-size:13px;line-height:1.5}
@@ -88,6 +88,63 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .lang-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #f0f0f0}
 .lang-row select{font:inherit;padding:10px;border:1.5px solid #e9d5ff;border-radius:12px;background:#fdf2f8;min-width:170px}
 .empty{padding:26px 22px;color:#888}
+
+.ibtn{border:1.5px solid #e9d5ff;background:#fdf2f8;color:#86198f;font-weight:900;border-radius:999px;padding:8px 12px;font-size:13px;white-space:nowrap;cursor:pointer}
+.ibtn.on{border-color:transparent;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff}
+.ibtn:active{transform:scale(.97)}
+.slide .ibtn{position:absolute;top:10px;right:10px;z-index:4;background:rgba(255,255,255,.94);border-color:#fff;color:#86198f}
+.slide .ibtn.on{background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff}
+.row>div:not(.row-actions){flex:1;min-width:0}
+.row .row-actions{display:flex;flex-direction:column;align-items:flex-end;gap:6px;margin-left:auto;flex:0 0 auto}
+.row .ibtn{padding:6px 10px;font-size:12px}
+.row .row-actions .go{margin-left:0}
+.detail-interest{display:flex;align-items:center;gap:8px;margin:0 0 12px}
+.inote{font-size:11px;color:#999;font-weight:600;margin:6px 0 10px}
+.detail-interest .inote{margin:0}
+.crown{line-height:1;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35))}
+.slide .crown-slide{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:64px;z-index:4}
+.slide.rank2{box-shadow:inset 0 0 0 4px #c7ccd3,0 10px 26px rgba(0,0,0,.18)}
+.slide.rank3{box-shadow:inset 0 0 0 4px #cd7f32,0 10px 26px rgba(0,0,0,.18)}
+.row.rank2{box-shadow:inset 0 0 0 2px #c7ccd3;border-radius:14px}
+.row.rank3{box-shadow:inset 0 0 0 2px #cd7f32;border-radius:14px}
+.crown-row{font-size:34px;flex:0 0 auto}
+.detail-card{position:relative}
+.detail-card.rank2{box-shadow:inset 0 0 0 4px #c7ccd3}
+.detail-card.rank3{box-shadow:inset 0 0 0 4px #cd7f32}
+.crown-detail{position:absolute;top:8px;left:50%;transform:translateX(-50%);font-size:96px;z-index:3}
+.rank-wrap{margin:18px 14px 4px;border:1.5px solid #f0e6f5;border-radius:22px;background:linear-gradient(180deg,#fff,#fdf2f8)}
+.rank-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:15px 16px 6px}
+.rank-head h2{margin:0;font-size:19px;font-weight:900;letter-spacing:-.4px}
+.rank-time{font-size:11px;color:#a1a1aa;font-weight:700}
+.rank-list{list-style:none;margin:0;padding:4px 8px}
+.rank-row{display:block;padding:9px 8px;border-bottom:1px solid #f5eef8;cursor:pointer;border-radius:12px}
+.rank-row:last-child{border-bottom:0}
+.rank-row.r1{background:linear-gradient(90deg,#fff7d6,#fff)}
+.rank-row.r2{box-shadow:inset 0 0 0 2px #c7ccd3}
+.rank-row.r3{box-shadow:inset 0 0 0 2px #cd7f32}
+.rank-row .rtop{display:flex;align-items:center;gap:8px}
+.rank-row .rk{display:flex;align-items:center;gap:2px;min-width:40px;font-weight:900;font-size:18px;color:#7c3aed}
+.crown-rank{font-size:26px}
+.rank-row .rthumb{width:40px;height:52px;border-radius:9px;object-fit:cover;background:linear-gradient(150deg,#ff2e88,#7c3aed);flex:0 0 auto}
+.rank-row .rmain{flex:1;min-width:0}
+.rank-row .rmain b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.28}
+.rank-row .rmain small{display:block;color:#777;font-size:11px;margin-top:2px;line-height:1.5}
+.rmain-city{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rbot{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:7px 0 1px 48px}
+.rbot .ibtn{padding:6px 10px;font-size:12px}
+.rbot .cheer-cnt{margin:0 2px 0 0}
+.rank-row .rmain .dday{color:#c026d3;font-weight:900}
+.mv{display:inline-block;font-size:11px;font-weight:900;padding:1px 6px;border-radius:999px;margin-left:4px}
+.mv.up{color:#059669;background:#ecfdf5}.mv.down{color:#dc2626;background:#fef2f2}.mv.new{color:#fff;background:#c026d3}.mv.same{color:#9ca3af;background:#f3f4f6}
+.rank-tools{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.minibtn{border:1.5px solid #f5d0fe;background:#fff;color:#86198f;font-weight:800;border-radius:999px;padding:4px 8px;font-size:11px;white-space:nowrap;cursor:pointer}
+.minibtn.on{border-color:transparent;background:linear-gradient(90deg,#ff2e88,#7c3aed);color:#fff}
+.cheer-cnt{font-size:10px;color:#999;font-weight:700}
+.rank-more{display:block;width:calc(100% - 32px);margin:4px 16px 14px;border:1.5px solid #e9d5ff;background:#fff;color:#86198f;font-weight:900;border-radius:14px;padding:11px;font-size:14px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#111;color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:90;opacity:0;transition:all .2s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.login-body{font-size:14px;color:#555;line-height:1.6;margin:8px 0 16px}
+#googleBtn{display:flex;justify-content:center;min-height:44px;align-items:center}
 </style></head>
 <body><div class="wrap">
 <header><div class="toprow">
@@ -103,6 +160,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 <div class="detail" id="langSettings" role="dialog" aria-modal="true"><div class="lang-sheet">
 <button class="detail-close" id="langClose" aria-label="Close">×</button>
 <h2 data-i18n="langTitle">Language by Continent</h2><div id="langRows"></div></div></div>
+<div class="detail" id="loginSheet" role="dialog" aria-modal="true"><div class="lang-sheet">
+<button class="detail-close" id="loginClose" aria-label="Close">×</button>
+<h2 id="loginTitle"></h2><p class="login-body" id="loginBody"></p>
+<div id="googleBtn"></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
 
 <script>
 const fmt=d=>d.replaceAll('-','.');
@@ -118,6 +182,20 @@ zh:{language:'语言',langTitle:'按大洲设置语言',concerts:'演唱会',alb
 es:{language:'Idioma',langTitle:'Idioma por continente',concerts:'Conciertos',albums:'Álbumes',byContinent:'Conciertos por continente',free:'GRATIS',global:'Global',ticketing:'Entradas Go',apply:'Solicitar Go',mostImminent:'Entradas más próximas',onSale:'En venta',ALL:'Global',ASIA:'Asia',EUROPE:'Europa',NORTH_AMERICA:'América del Norte',SOUTH_AMERICA:'América del Sur',OCEANIA:'Oceanía',AFRICA:'África'},
 th:{language:'ภาษา',langTitle:'ภาษาตามทวีป',concerts:'คอนเสิร์ต',albums:'อัลบั้ม',byContinent:'คอนเสิร์ตตามทวีป',free:'ฟรี',global:'ทั่วโลก',ticketing:'ซื้อบัตร Go',apply:'สมัคร Go',ALL:'ทั่วโลก',ASIA:'เอเชีย',EUROPE:'ยุโรป',NORTH_AMERICA:'อเมริกาเหนือ',SOUTH_AMERICA:'อเมริกาใต้',OCEANIA:'โอเชียเนีย',AFRICA:'แอฟริกา'},
 id:{language:'Bahasa',langTitle:'Bahasa per Benua',concerts:'Konser',albums:'Album',byContinent:'Konser per Benua',free:'GRATIS',global:'Global',ticketing:'Beli Tiket Go',apply:'Daftar Go',ALL:'Global',ASIA:'Asia',EUROPE:'Eropa',NORTH_AMERICA:'Amerika Utara',SOUTH_AMERICA:'Amerika Selatan',OCEANIA:'Oseania',AFRICA:'Afrika'}};
+
+(function(){
+const A={
+en:{interest:'☐ Interested',interested:'☑ Interested ✓',interestNote:'Saved on this device',interestAdded:'Interest saved on this device',rankTitle:'Live Interest Ranking',rankUpdated:'Updated',rankMore:'Show all',rankCollapse:'Collapse',cheer:'Cheer',cheeredToday:'Cheered today',cheerDevice:'This device',share:'Share',shareCopied:'Link copied',ended:'Ended',loginTitle:'Sign in with Google to mark interest',loginBody:'We keep only a hashed account ID for this session. No email or name is stored. Interest marks are saved on this device.'},
+ko:{interest:'☐ 관심 체크',interested:'☑ 관심 표시 완료',interestNote:'이 기기 저장',interestAdded:'관심 표시 완료 — 이 기기에 저장됨',rankTitle:'실시간 관심공연 순위',rankUpdated:'업데이트',rankMore:'더보기',rankCollapse:'접기',cheer:'응원하기',cheeredToday:'오늘 응원 완료',cheerDevice:'이 기기',share:'공유',shareCopied:'링크가 복사되었습니다',ended:'종료',loginTitle:'관심 체크는 Google 로그인 후 저장됩니다',loginBody:'이메일·이름은 저장하지 않고 계정 ID 해시만 이 세션에 저장합니다. 관심 표시는 이 기기에 저장됩니다.'},
+ja:{interest:'☐ 興味あり',interested:'☑ 興味あり ✓',interestNote:'この端末に保存',interestAdded:'この端末に保存しました',rankTitle:'ライブ関心公演ランキング',rankUpdated:'更新',rankMore:'もっと見る',rankCollapse:'閉じる',cheer:'応援',cheeredToday:'本日応援済み',cheerDevice:'この端末',share:'共有',shareCopied:'リンクをコピーしました',ended:'終了',loginTitle:'Google でログインして興味ありを登録',loginBody:'メール・名前は保存せず、アカウントIDのハッシュのみこのセッションに保存します。'},
+vi:{interest:'☐ Quan tâm',interested:'☑ Đã quan tâm ✓',interestNote:'Lưu trên thiết bị này',interestAdded:'Đã lưu trên thiết bị này',rankTitle:'Bảng xếp hạng quan tâm trực tiếp',rankUpdated:'Cập nhật',rankMore:'Xem thêm',rankCollapse:'Thu gọn',cheer:'Cổ vũ',cheeredToday:'Đã cổ vũ hôm nay',cheerDevice:'Thiết bị này',share:'Chia sẻ',shareCopied:'Đã sao chép liên kết',ended:'Đã kết thúc',loginTitle:'Đăng nhập Google để đánh dấu quan tâm',loginBody:'Chỉ lưu hash ID tài khoản trong phiên này. Không lưu email, tên.'},
+zh:{interest:'☐ 感兴趣',interested:'☑ 已标记 ✓',interestNote:'保存在此设备',interestAdded:'已保存到此设备',rankTitle:'实时关注演出排行',rankUpdated:'更新',rankMore:'查看更多',rankCollapse:'收起',cheer:'应援',cheeredToday:'今日已应援',cheerDevice:'此设备',share:'分享',shareCopied:'已复制链接',ended:'已结束',loginTitle:'使用 Google 登录后标记关注',loginBody:'仅在本会话保存账号 ID 哈希，不保存邮箱与姓名。'},
+es:{interest:'☐ Me interesa',interested:'☑ Marcado ✓',interestNote:'Guardado en este dispositivo',interestAdded:'Guardado en este dispositivo',rankTitle:'Ranking de interés en vivo',rankUpdated:'Actualizado',rankMore:'Ver todo',rankCollapse:'Cerrar',cheer:'Apoyar',cheeredToday:'Apoyado hoy',cheerDevice:'Este dispositivo',share:'Compartir',shareCopied:'Enlace copiado',ended:'Finalizado',loginTitle:'Inicia sesión con Google para marcar interés',loginBody:'Solo guardamos un hash del ID de cuenta en esta sesión. No se guarda correo ni nombre.'},
+th:{interest:'☐ สนใจ',interested:'☑ สนใจแล้ว ✓',interestNote:'บันทึกในอุปกรณ์นี้',interestAdded:'บันทึกในอุปกรณ์นี้แล้ว',rankTitle:'อันดับคอนเสิร์ตที่น่าสนใจ (เรียลไทม์)',rankUpdated:'อัปเดต',rankMore:'ดูทั้งหมด',rankCollapse:'ย่อ',cheer:'เชียร์',cheeredToday:'เชียร์วันนี้แล้ว',cheerDevice:'อุปกรณ์นี้',share:'แชร์',shareCopied:'คัดลอกลิงก์แล้ว',ended:'สิ้นสุด',loginTitle:'ลงชื่อเข้าใช้ Google เพื่อทำเครื่องหมายสนใจ',loginBody:'เก็บเพียงแฮชรหัสบัญชีในเซสชันนี้ ไม่เก็บอีเมลหรือชื่อ'},
+id:{interest:'☐ Tertarik',interested:'☑ Ditandai ✓',interestNote:'Disimpan di perangkat ini',interestAdded:'Disimpan di perangkat ini',rankTitle:'Peringkat Minat Langsung',rankUpdated:'Diperbarui',rankMore:'Lihat semua',rankCollapse:'Tutup',cheer:'Dukung',cheeredToday:'Sudah didukung hari ini',cheerDevice:'Perangkat ini',share:'Bagikan',shareCopied:'Tautan disalin',ended:'Berakhir',loginTitle:'Masuk dengan Google untuk menandai minat',loginBody:'Kami hanya menyimpan hash ID akun untuk sesi ini. Email dan nama tidak disimpan.'}
+};
+for(const k in A){ if(I18N[k]) Object.assign(I18N[k], A[k]); }
+})();
 let continentLang={ALL:'en',ASIA:'en',EUROPE:'en',NORTH_AMERICA:'en',SOUTH_AMERICA:'en',OCEANIA:'en',AFRICA:'en'};
 try{continentLang={...continentLang,...JSON.parse(localStorage.getItem('kpop-norae-continent-lang')||'{}')}}catch(e){}
 let currentLang='en', concerts=[], albums=[], view='concert';
@@ -125,6 +203,96 @@ let sortMode='ticketing';
 try{sortMode=localStorage.getItem('kpop-norae-sort')==='show'?'show':'ticketing'}catch(e){}
 const t=k=>(I18N[currentLang]&&I18N[currentLang][k])||I18N.en[k]||k;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
+const LS_INTEREST_PREFIX='kpop-norae-interest-v1:';
+const LS_CHEER='kpop-norae-cheers-v1';
+const LS_RANK_PREV='kpop-norae-rank-prev';
+let gOwner=null; try{gOwner=sessionStorage.getItem('kpop-norae-gid')||null}catch(e){}
+let pendingInterestId=null, rankExpanded=false, currentDetailId=null, googleReady=false, googleInited=false;
+let rankPrev=null; try{rankPrev=JSON.parse(localStorage.getItem(LS_RANK_PREV)||'null')}catch(e){}
+function readLS(k,def){try{const v=JSON.parse(localStorage.getItem(k));return v==null?def:v}catch(e){return def}}
+function myInterests(){ if(!gOwner)return []; const a=readLS(LS_INTEREST_PREFIX+gOwner,[]); return Array.isArray(a)?a:[]; }
+function saveMyInterests(a){ if(!gOwner)return; try{localStorage.setItem(LS_INTEREST_PREFIX+gOwner,JSON.stringify(a))}catch(e){} }
+function deviceInterests(){ const out=new Set(); try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k&&k.indexOf(LS_INTEREST_PREFIX)===0){ const a=readLS(k,[]); if(Array.isArray(a))a.forEach(x=>out.add(x)); } } }catch(e){} return out; }
+function isInterested(id){ return myInterests().indexOf(id)>=0; }
+function interestLabel(on){ return on?t('interested'):t('interest'); }
+function interestBtn(id){ const on=isInterested(id); return `<button class="ibtn ${on?'on':''}" type="button" data-interest="${esc(id)}" aria-pressed="${on}">${esc(interestLabel(on))}</button>`; }
+function scoreOf(c,now,dev){ let s=0;
+  if(c.ticket_next){ const tt=new Date(c.ticket_next).getTime(); if(tt>now.getTime()){ const d=(tt-now.getTime())/864e5; s+=Math.max(0,30-Math.min(30,d*1.5)); } }
+  const st=new Date(c.start+'T00:00:00+09:00').getTime(); const ds=(st-now.getTime())/864e5; if(ds>=0) s+=Math.max(0,50-Math.min(50,ds*0.5));
+  if(/sold\s*out|매진/i.test((c.sale_note||'')+' '+(c.note||''))) s+=8;
+  if(dev&&dev.has(c.id)) s+=20;
+  return s;
+}
+function rankingList(now){ now=now||new Date(); const dev=deviceInterests();
+  return concerts.map(c=>({c,s:scoreOf(c,now,dev)})).sort((a,b)=>b.s-a.s||new Date(a.c.start)-new Date(b.c.start)).map(x=>x.c);
+}
+function topThree(){ const l=rankingList(new Date()); return [l[0]&&l[0].id,l[1]&&l[1].id,l[2]&&l[2].id]; }
+function rankClass(id,t3){ return id===t3[1]?'rank2':id===t3[2]?'rank3':''; }
+function isTop1(id,t3){ return id===t3[0]; }
+function hhmm(d){ return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'); }
+function cheerState(){ return readLS(LS_CHEER,{}); }
+function todayKey(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function cheerInfo(id){ const st=cheerState()[id]||{}; return {count:Number(st.count)||0,last:st.last||'',today:st.last===todayKey()}; }
+function movBadge(id,idx,prev){ if(!prev||!prev.length)return '<span class="mv new">NEW</span>'; const p=prev.indexOf(id); if(p<0)return '<span class="mv new">NEW</span>'; if(p>idx)return `<span class="mv up">▲${p-idx}</span>`; if(p<idx)return `<span class="mv down">▼${idx-p}</span>`; return '<span class="mv same">–</span>'; }
+function rankingHtml(){
+  const now=new Date(); const list=rankingList(now);
+  const shown=rankExpanded?list:list.slice(0,7);
+  const prev=(rankPrev&&Array.isArray(rankPrev.ids))?rankPrev.ids:[];
+  const rows=shown.map((c,i)=>{ const ci=cheerInfo(c.id); const cls=i===0?'r1':i===1?'r2':i===2?'r3':'';
+    return `<li class="rank-row ${cls}" data-rank-id="${esc(c.id)}" tabindex="0">
+      <div class="rtop">
+        <span class="rk">${i===0?'<span class="crown crown-rank" aria-label="No.1">👑</span>':''}${i+1}</span>
+        ${c.image?`<img class="rthumb" src="${esc(c.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:'<div class="rthumb"></div>'}
+        <div class="rmain"><b>${esc(c.artist)} — ${esc(c.title)}</b><small><span class="dday">${esc(ddayLabel(c))}</span>${movBadge(c.id,i,prev)}<span class="rmain-city">${esc(c.city)} · ${esc(c.venue)}</span></small></div>
+      </div>
+      <div class="rbot">
+        ${interestBtn(c.id)}
+        <button class="minibtn ${ci.today?'on':''}" type="button" data-cheer="${esc(c.id)}">${esc(ci.today?t('cheeredToday'):t('cheer'))}</button>
+        <span class="cheer-cnt">${esc(t('cheerDevice'))} ${ci.count}</span>
+        <button class="minibtn" type="button" data-share="${esc(c.id)}">${esc(t('share'))}</button>
+      </div>
+    </li>`; }).join('');
+  return `<section class="rank-wrap" id="rankSection" aria-label="${esc(t('rankTitle'))}">
+    <div class="rank-head"><h2>${esc(t('rankTitle'))}</h2><span class="rank-time">${esc(t('rankUpdated'))} ${hhmm(now)}</span></div>
+    <ol class="rank-list">${rows}</ol>
+    <button class="rank-more" type="button" data-rank-more>${esc(rankExpanded?t('rankCollapse'):t('rankMore'))} (${list.length})</button>
+  </section>`;
+}
+function saveRankSnapshot(){ try{ localStorage.setItem(LS_RANK_PREV, JSON.stringify({ids:rankingList(new Date()).map(c=>c.id), at:Date.now()})); }catch(e){} }
+let toastTimer=null;
+function toast(msg){ const el=document.getElementById('toast'); if(!el)return; el.textContent=msg; el.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove('show'),2200); }
+function rerender(){ const y=window.scrollY; const openId=currentDetailId; route(); if(openId && detail.classList.contains('open'))openDetail(openId); window.scrollTo({top:y}); }
+function toggleInterest(id){
+  if(!gOwner){ pendingInterestId=id; openLogin(); return; }
+  const arr=myInterests(); const i=arr.indexOf(id);
+  if(i>=0)arr.splice(i,1); else arr.push(id);
+  saveMyInterests(arr); rerender(); if(i<0)toast(t('interestAdded'));
+}
+function doCheer(id){ const st=cheerState(); const cur=st[id]||{count:0,last:''}; if(cur.last===todayKey()){ toast(t('cheeredToday')); return; } st[id]={count:(Number(cur.count)||0)+1,last:todayKey()}; try{localStorage.setItem(LS_CHEER,JSON.stringify(st))}catch(e){} rerender(); toast(t('cheer')+' ✓'); }
+function doShare(id){ const url='https://kpop-norae.github.io/?c='+encodeURIComponent(id); if(navigator.share){ navigator.share({title:'K-POP Hub',url:url}).catch(()=>{}); return; } const done=()=>toast(t('shareCopied')); if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done,()=>toast(url)); } else { toast(url); } }
+function openLogin(){ const sh=document.getElementById('loginSheet'); const tt=document.getElementById('loginTitle'), bb=document.getElementById('loginBody'); if(tt)tt.textContent=t('loginTitle'); if(bb)bb.textContent=t('loginBody'); if(sh)sh.classList.add('open'); if(googleReady)renderGoogleBtn(); }
+function closeLogin(){ const sh=document.getElementById('loginSheet'); if(sh)sh.classList.remove('open'); pendingInterestId=null; }
+function initGoogle(){ if(googleInited)return; if(!(window.google&&google.accounts&&google.accounts.id))return; googleInited=true; googleReady=true;
+  try{ google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID, callback:onGoogleCredential, ux_mode:'popup', auto_select:false, cancel_on_tap_outside:true}); }catch(e){}
+  if(document.getElementById('loginSheet')&&document.getElementById('loginSheet').classList.contains('open'))renderGoogleBtn();
+}
+function renderGoogleBtn(){ const el=document.getElementById('googleBtn'); if(!el||!window.google||!google.accounts||!google.accounts.id)return; el.innerHTML=''; try{ google.accounts.id.renderButton(el,{theme:'outline',size:'large',text:'signin_with',shape:'pill'}); }catch(e){} }
+function sha256hex(str){ return crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(buf=>Array.prototype.map.call(new Uint8Array(buf),b=>('0'+b.toString(16)).slice(-2)).join('')); }
+function onGoogleCredential(resp){
+  try{
+    const part=String((resp&&resp.credential)||'').split('.')[1]||'';
+    const b64=part.replace(/-/g,'+').replace(/_/g,'/');
+    const json=decodeURIComponent(Array.prototype.map.call(atob(b64),ch=>'%'+('00'+ch.charCodeAt(0).toString(16)).slice(-2)).join(''));
+    const sub=String(JSON.parse(json).sub||''); if(!sub)return;
+    sha256hex(sub).then(h=>{ gOwner=h.slice(0,16); try{sessionStorage.setItem('kpop-norae-gid',gOwner)}catch(e){}
+      document.getElementById('loginSheet').classList.remove('open');
+      const id=pendingInterestId; pendingInterestId=null;
+      if(id)toggleInterest(id); else rerender();
+    });
+  }catch(e){}
+}
 function ddayLabel(c){
   const now=new Date();
   const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
@@ -134,6 +302,7 @@ function ddayLabel(c){
     return `${t('dday')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(c.ticket_next)}`;
   }
   const showDays=Math.round((kstDay(c.start+'T00:00:00+09:00')-kstDay(now))/864e5);
+  if(showDays<0) return `${t('ended')} · ${fmtD(c.start)}`;
   return `${t('show')} ${showDays<=0?'D-Day':'D-'+showDays} · ${fmtD(c.start)}`;
 }
 function sortDDay(list){
@@ -155,8 +324,11 @@ const byContinent=code=>code==='ALL'?live():live().filter(c=>(c.continents||[]).
 function carouselHtml(items){
   if(!items.length)return `<p class="empty">${t('noContinent')}</p>`;
   const seq=items.length>1?[items[items.length-1],...items,items[0]]:items;
+  const t3=topThree();
   const slide=(c,i)=>`
-  <article class="slide" data-concert="${esc(c.id)}" data-real="${items.indexOf(c)}" tabindex="0" role="button">
+  <article class="slide ${rankClass(c.id,t3)}" data-concert="${esc(c.id)}" data-real="${items.indexOf(c)}" tabindex="0" role="button">
+    ${isTop1(c.id,t3)?'<span class="crown crown-slide" aria-label="No.1">👑</span>':''}
+    ${interestBtn(c.id)}
     ${c.image?`<img class="poster" src="${esc(c.image)}" alt="${esc(c.artist)} ${esc(c.title)}" loading="${i>1?'lazy':'eager'}" onerror="this.remove()">`:`<div class="fallback">${esc(c.artist)}</div>`}
     <div class="shade"></div><div class="meta">
       <span class="badge">${esc(ddayLabel(c))}</span>${c.free?`<span class="badge free">${t('free')}</span>`:''}
@@ -173,12 +345,14 @@ function carouselHtml(items){
 }
 function listHtml(items){
   if(!items.length)return `<p class="empty">${t('noContinent')}</p>`;
+  const t3=topThree();
   return `<section class="list">${items.map(c=>`
-  <div class="row" data-concert="${esc(c.id)}" tabindex="0" role="button">
+  <div class="row ${rankClass(c.id,t3)}" data-concert="${esc(c.id)}" tabindex="0" role="button">
+    ${isTop1(c.id,t3)?'<span class="crown crown-row" aria-label="No.1">👑</span>':''}
     ${c.image?`<img class="thumb" src="${esc(c.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;thumb&quot;></div>'">`:'<div class="thumb"></div>'}
     <div><h3>${esc(c.artist)} — ${esc(c.title)}</h3>
     <p><span class="dday">${esc(ddayLabel(c))}</span>${c.free?` · <span class="free">${t('free')}</span>`:''}<br>${fmt(c.start)} ~ ${fmt(c.end)}<br>${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}</p></div>
-    <span class="go">›</span></div>`).join('')}</section>`;
+    <div class="row-actions">${interestBtn(c.id)}<span class="go">›</span></div></div>`).join('')}</section>`;
 }
 function continentPicker(selected){
   const icon=(code,label,inner,cls='')=>`<button class="cont-icon ${cls} ${selected===code?'on':''}" data-continent="${code}"><span class="ic">${inner}</span><b>${label}</b>${byContinent(code).length?'':`<small>${t('noUpcoming')}</small>`}</button>`;
@@ -224,7 +398,7 @@ function route(){
   }else{
     const soon=openingSoon(live());
     const homeList=sortMode==='show'?sortShow(live()):soon;
-    app.innerHTML=carouselHtml(live())+continentPicker('ALL')+catbar()
+    app.innerHTML=carouselHtml(live())+continentPicker('ALL')+catbar()+rankingHtml()
       +`<div class="sec-head"><h2>${sortMode==='show'?t('concerts'):t('openingSoon')}</h2>${sortBar()}</div>`+listHtml(homeList);
   }
   bindCarousel();
@@ -266,9 +440,15 @@ function openDetail(id,imminent=false){
       <b>${t('continent')}</b> ${(c.continents||[]).map(x=>t(x)).join(' · ')}
       ${c.sale_note?`<br>${esc(c.sale_note)}`:''}${c.note?`<br>${esc(c.note)}`:''}
       <br><span style="color:#999;font-size:12px">${esc(c.image_source||'')}</span></div>
+      <div class="detail-interest">${interestBtn(c.id)}<span class="inote">${esc(t('interestNote'))}</span></div>
       ${c.goods_link?`<a class="goods-go" href="${esc(c.goods_link)}" target="_blank" rel="noopener">${t('goods')} Go</a>`:''}
       <a class="ticket-go" href="${esc(c.link)}" target="_blank" rel="noopener">${c.free?t('apply'):t('ticketing')}</a>
     </div>`;
+  currentDetailId=id;
+  const dcard=document.querySelector('.detail-card');
+  if(dcard){ const t3=topThree(); dcard.classList.remove('rank2','rank3'); const rc=rankClass(id,t3); if(rc)dcard.classList.add(rc);
+    const oldCrown=dcard.querySelector('.crown-detail'); if(oldCrown)oldCrown.remove();
+    if(isTop1(id,t3)){ const cr=document.createElement('span'); cr.className='crown crown-detail'; cr.setAttribute('aria-label','No.1'); cr.textContent='👑'; dcard.appendChild(cr); } }
   detail.classList.add('open');
 }
 /* deep links: https://kpop-norae.github.io/?c=taeyong · ?concert=taeyong · #taeyong · #/concert/taeyong */
@@ -292,7 +472,8 @@ function openDeepLink(){
   openDetail(c.id); return true;
 }
 function closeDetail(){
-  detail.classList.remove('open');
+  detail.classList.remove('open'); currentDetailId=null;
+  const ccard=document.querySelector('.detail-card'); if(ccard){ ccard.classList.remove('rank2','rank3'); const oc=ccard.querySelector('.crown-detail'); if(oc)oc.remove(); }
   let touched=false; const url=new URL(location.href);
   ['c','concert'].forEach(k=>{if(url.searchParams.has(k)){url.searchParams.delete(k);touched=true;}});
   const h=decodeURIComponent((location.hash||'').replace(/^#/,'')).replace(/^\//,'');
@@ -302,6 +483,11 @@ function closeDetail(){
 document.getElementById('detailClose').addEventListener('click',closeDetail);
 detail.addEventListener('click',e=>{if(e.target===detail)closeDetail()});
 document.addEventListener('click',e=>{
+  const ib=e.target.closest('[data-interest]'); if(ib){e.preventDefault();e.stopPropagation();toggleInterest(ib.dataset.interest);return;}
+  const ch=e.target.closest('[data-cheer]'); if(ch){e.stopPropagation();doCheer(ch.dataset.cheer);return;}
+  const sh=e.target.closest('[data-share]'); if(sh){e.stopPropagation();doShare(sh.dataset.share);return;}
+  const rm=e.target.closest('[data-rank-more]'); if(rm){rankExpanded=!rankExpanded;rerender();return;}
+  const rr=e.target.closest('[data-rank-id]'); if(rr){openDetail(rr.dataset.rankId);return;}
   const card=e.target.closest('[data-concert]'); if(card){openDetail(card.dataset.concert);return;}
   const cont=e.target.closest('[data-continent]');
   if(cont){view='concert';location.hash='#/continent/'+cont.dataset.continent;
@@ -328,6 +514,12 @@ function renderLangRows(){
 document.getElementById('langBtn').addEventListener('click',()=>{renderLangRows();langSheet.classList.add('open')});
 document.getElementById('langClose').addEventListener('click',()=>langSheet.classList.remove('open'));
 langSheet.addEventListener('click',e=>{if(e.target===langSheet)langSheet.classList.remove('open')});
+document.getElementById('loginClose').addEventListener('click',closeLogin);
+document.getElementById('loginSheet').addEventListener('click',e=>{if(e.target===document.getElementById('loginSheet'))closeLogin()});
+window.addEventListener('pagehide',saveRankSnapshot);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)saveRankSnapshot();});
+setInterval(()=>{ const el=document.getElementById('rankSection'); if(el&&!detail.classList.contains('open'))el.outerHTML=rankingHtml(); },60000);
+(function(){ const sc=document.createElement('script'); sc.src='https://accounts.google.com/gsi/client'; sc.async=true; sc.defer=true; sc.onload=initGoogle; document.head.appendChild(sc); })();
 Promise.all([fetch('concerts.json').then(r=>r.json()),fetch('albums.json').then(r=>r.json())])
  .then(([c,a])=>{concerts=c;albums=a;route();openDeepLink();});
 </script></body></html>
