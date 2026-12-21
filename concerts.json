@@ -436,5 +436,74 @@
   "goods_name": "RBW SHOP Official Goods Shop",
   "goods_link": "https://rbwshop.com/",
   "expires": "2027-01-03T23:59:59+09:00"
+ },
+ {
+  "id": "bts-sg",
+  "artist": "BTS",
+  "title": "WORLD TOUR 'ARIRANG' IN SINGAPORE",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "venue": "National Stadium",
+  "city": "SINGAPORE",
+  "country": "SINGAPORE",
+  "continents": [
+   "ASIA"
+  ],
+  "free": false,
+  "link": "https://www.livenation.sg/event/bts-world-tour-arirang-in-singapore-singapore-tickets-edp1675139",
+  "sale_note": "Final night Dec 22, 7:00 PM SGT · All 4 Singapore shows SOLD OUT",
+  "note": "BTS WORLD TOUR 'ARIRANG' — Singapore · Dec 17, 19, 20, 22 · Ticketmaster SG is the only official channel · resold tickets may be invalidated.",
+  "ticket_next": null,
+  "image": "img/bts-sg.webp",
+  "image_source": "Official poster © BIGHIT MUSIC / Live Nation Singapore",
+  "goods_name": null,
+  "goods_link": null,
+  "expires": "2026-12-22T23:59:59+09:00"
+ },
+ {
+  "id": "akmu-hk",
+  "artist": "AKMU",
+  "title": "ASIA TOUR 2027 [AKDONGDEUL] IN HONG KONG",
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "venue": "MacPherson Stadium",
+  "city": "HONG KONG",
+  "country": "HONG KONG",
+  "continents": [
+   "ASIA"
+  ],
+  "free": false,
+  "link": "https://www.uutix.com/AKMU2027HK",
+  "sale_note": "General sale Dec 22, 12:00 PM HKT · Jan 31 added show · uutix / Trip.com / Ctrip",
+  "note": "HK$1,788 VIP (standing/seated) · HK$1,388 Zone A & Restricted View · HK$988 Zone B · Jan 30 sold out · uutix adds HK$25 per ticket.",
+  "ticket_next": "2026-12-22T12:00:00+08:00",
+  "image": "img/akmu-hk.webp",
+  "image_source": "Official poster © CQ Entertainment / AKMU",
+  "goods_name": null,
+  "goods_link": null,
+  "expires": "2027-01-31T23:59:59+09:00"
+ },
+ {
+  "id": "fromis9-seoul",
+  "artist": "fromis_9",
+  "title": "2nd FANMEETING [FROMIS ON AIR : FRIENDS]",
+  "start": "2027-01-23",
+  "end": "2027-01-24",
+  "venue": "Grand Peace Palace, Kyung Hee University",
+  "city": "SEOUL",
+  "country": "KOREA",
+  "continents": [
+   "ASIA"
+  ],
+  "free": false,
+  "link": "https://www.ticketlink.co.kr/global/en/product/67657",
+  "sale_note": "General sale Dec 22, 20:00 KST · Ticketlink + Ticketlink Global · flover 2026 presale Dec 21",
+  "note": "VIP ₩154,000 (soundcheck incl.) · R ₩121,000 · S ₩110,000 · age 7+ · Jan 24 show also livestreamed online.",
+  "ticket_next": "2026-12-22T20:00:00+09:00",
+  "image": "img/fromis9-seoul.webp",
+  "image_source": "Official poster © ASND / Ticketlink",
+  "goods_name": null,
+  "goods_link": null,
+  "expires": "2027-01-24T23:59:59+09:00"
  }
 ]
