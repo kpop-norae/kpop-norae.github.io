@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>K-POP Hub</title>
+<title>K-Culture Hub</title>
 <link rel="canonical" href="https://kpop-norae.github.io/">
-<meta property="og:site_name" content="K-POP Hub"><meta property="og:title" content="K-POP Hub">
+<meta property="og:site_name" content="K-Culture Hub"><meta property="og:title" content="K-Culture Hub">
 <meta property="og:url" content="https://kpop-norae.github.io/">
-<meta name="description" content="K-POP Hub — K-pop concert schedules and official ticket links by continent.">
-<meta property="og:description" content="K-POP Hub — K-pop concert schedules and official ticket links by continent.">
+<meta name="description" content="K-Culture Hub — K-pop concert schedules and official ticket links by continent.">
+<meta property="og:description" content="K-Culture Hub — K-pop concert schedules and official ticket links by continent.">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;background:#f6f6f8;color:#111}
@@ -173,7 +173,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 </style></head>
 <body><div class="wrap">
 <header><div class="toprow">
-<a class="logo" id="logoHome" href="#/" aria-label="K-POP Hub Global home"><span class="mark">♪</span><span><b>K-POP Hub</b><small>GLOBAL</small></span></a>
+<a class="logo" id="logoHome" href="#/" aria-label="K-Culture Hub Global home"><span class="mark">♪</span><span><b>K-Culture Hub</b><small>GLOBAL</small></span></a>
 <div class="spacer"></div>
 <button class="langbtn" id="langBtn" type="button">🌐 <span data-i18n="language">Language</span></button>
 </div></header>
@@ -220,7 +220,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
 // 0-cost public counter (Google Apps Script + Google Sheets, all visitors share the same counts)
 const COUNTER_URL='https://script.google.com/macros/s/AKfycbznlRpHH-gLMiqjZYnOjipnGPz0DItsll3c1KgIh9dB554CdZsk9EjcRGjxtNJxM1GojQ/exec';
-const DATA_V='20261222a'; // bump on each deploy so a cached concerts/albums json never serves stale data
+const DATA_V='20261222b'; // bump on each deploy so a cached concerts/albums json never serves stale data
 function randomSid(){try{const b=new Uint8Array(16);(window.crypto||window.msCrypto).getRandomValues(b);return [...b].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return ('sid'+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,32);}}
 function sessionSid(){try{let s=sessionStorage.getItem('kpop-norae-sid');if(s&&/^[A-Za-z0-9_-]{16,64}$/.test(s))return s;s=randomSid();sessionStorage.setItem('kpop-norae-sid',s);return s;}catch(e){return'';}}
 let traffic={};
@@ -277,7 +277,12 @@ function ddayLabel(c){
     const days=Math.round((kstDay(next+'T00:00:00+09:00')-todayK)/864e5);
     return `${t('show')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(next)}`;
   }
-  return `${t('dday')} D-Day`;
+  // no ticketing date: count down to the show date range (KST calendar days)
+  const sK=kstDay(c.start+'T00:00:00+09:00'), eK=kstDay((c.end||c.start)+'T00:00:00+09:00');
+  if(todayK>eK)return `${fmtD(c.end||c.start)} · Ended`;
+  if(todayK<sK){const days=Math.round((sK-todayK)/864e5);return `${t('show')} D-${days} · ${fmtD(c.start)}`;}
+  if(Math.round((eK-sK)/864e5)<=6)return `${t('show')} D-Day · ${fmtD(c.start)}`; // consecutive multi-day run including today
+  return `${t('show')} · ${fmtD(c.start)}–${fmtD(c.end)}`; // ongoing multi-city tour without per-date list
 }
 function sortDDay(list){
   const now=new Date();
@@ -570,8 +575,8 @@ document.addEventListener('click',e=>{
   const rm=e.target.closest('[data-rank-more]');
   if(rm){rankExpanded=!rankExpanded;const y=window.scrollY;route();window.scrollTo({top:y});return;}
   const sh=e.target.closest('[data-share-rank]');
-  if(sh){const url='https://kpop-norae.github.io/';const text='🔥 K-POP Hub Live Interest Ranking — cheer for your idol! '+url;
-    if(navigator.share)navigator.share({title:'K-POP Hub',text,url}).catch(()=>{});
+  if(sh){const url='https://kpop-norae.github.io/';const text='🔥 K-Culture Hub Live Interest Ranking — cheer for your idol! '+url;
+    if(navigator.share)navigator.share({title:'K-Culture Hub',text,url}).catch(()=>{});
     else if(navigator.clipboard)navigator.clipboard.writeText(text);
     return;}
   const card=e.target.closest('[data-concert]'); if(card){openDetail(card.dataset.concert);return;}
