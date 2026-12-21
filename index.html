@@ -174,6 +174,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
 // 0-cost public counter (Google Apps Script + Google Sheets, all visitors share the same counts)
 const COUNTER_URL='https://script.google.com/macros/s/AKfycbznlRpHH-gLMiqjZYnOjipnGPz0DItsll3c1KgIh9dB554CdZsk9EjcRGjxtNJxM1GojQ/exec';
+const DATA_V='20261221b'; // bump on each deploy so a cached concerts/albums json never serves stale SBS/TXT data
+function randomSid(){try{const b=new Uint8Array(16);(window.crypto||window.msCrypto).getRandomValues(b);return [...b].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return ('sid'+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,32);}}
+function sessionSid(){try{let s=sessionStorage.getItem('kpop-norae-sid');if(s&&/^[A-Za-z0-9_-]{16,64}$/.test(s))return s;s=randomSid();sessionStorage.setItem('kpop-norae-sid',s);return s;}catch(e){return'';}}
 let traffic={};
 let pendingInterestId=null;
 function googleHash(){try{return sessionStorage.getItem('kpop-norae-google-hash')||''}catch(e){return''}}
@@ -321,6 +324,7 @@ function counterHit(type,id,delta,uid){
   if(!COUNTER_URL||!id)return Promise.resolve(null);
   let url=COUNTER_URL+'?op=hit&type='+encodeURIComponent(type)+'&id='+encodeURIComponent(id);
   if(type==='interest')url+='&delta='+(delta>0?1:-1)+'&uid='+encodeURIComponent(uid||googleHash());
+  if(type==='link'||type==='view')url+='&ssid='+encodeURIComponent(sessionSid());
   return fetch(url,{cache:'no-store',keepalive:true}).then(r=>r.json()).then(j=>{
     if(j&&j.ok&&j.counts)traffic=j.counts;
     if(j&&j.type==='interest'&&typeof j.active==='boolean')syncInterest(id,j.active);
@@ -328,6 +332,8 @@ function counterHit(type,id,delta,uid){
   }).catch(()=>null);
 }
 function trackLink(id){
+  // one link count per browser session (tab) per concert; repeat clicks in the same session do not reach the server
+  try{const k='kpop-norae-link-'+id;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){}
   const t0=trafficOf(id);
   traffic[id]={link_clicks:t0.link_clicks+1,deep_views:t0.deep_views,interest_count:t0.interest_count}; // optimistic local count
   refreshNoScroll();
@@ -533,6 +539,6 @@ document.getElementById('langBtn').addEventListener('click',()=>{renderLangRows(
 document.getElementById('langClose').addEventListener('click',()=>langSheet.classList.remove('open'));
 langSheet.addEventListener('click',e=>{if(e.target===langSheet)langSheet.classList.remove('open')});
 setInterval(()=>{loadTraffic().then(()=>{if(view==='concert'&&!(location.hash||'').includes('continent'))route();});},60000);
-Promise.all([fetch('concerts.json').then(r=>r.json()),fetch('albums.json').then(r=>r.json()),loadTraffic()])
+Promise.all([fetch('concerts.json?v='+DATA_V,{cache:'no-store'}).then(r=>r.json()),fetch('albums.json?v='+DATA_V,{cache:'no-store'}).then(r=>r.json()),loadTraffic()])
  .then(([c,a])=>{concerts=c;albums=a;route();openDeepLink();});
 </script></body></html>
