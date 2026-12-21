@@ -408,8 +408,8 @@
   "sale_note": "",
   "note": "",
   "ticket_next": null,
-  "image": "",
-  "image_source": "Official ticket seller: Melon Ticket Global",
+  "image": "https://cdnticket.melon.co.kr/resource/image/upload/common/2026/11/2026111715401648a15679-abba-48d3-82ac-a84f9f8d3e21.jpg/melon/quality/90/optimize",
+  "image_source": "Official poster · Melon Ticket",
   "goods_name": "THE BOYZ Official Goods Shop",
   "goods_link": "https://shop.weverseshop.io/",
   "expires": "2026-12-27T23:59:59+09:00"
@@ -431,8 +431,8 @@
   "sale_note": "",
   "note": "",
   "ticket_next": null,
-  "image": "",
-  "image_source": "Official ticket seller: Melon Ticket Global / RBW",
+  "image": "https://cdnticket.melon.co.kr/resource/image/upload/product/2026/11/20261126160951398059f0-bc8e-49c7-8e4b-1778e479154c.jpg/melon/strip/true/quality/50",
+  "image_source": "Official poster · Melon Ticket",
   "goods_name": "RBW SHOP Official Goods Shop",
   "goods_link": "https://rbwshop.com/",
   "expires": "2027-01-03T23:59:59+09:00"
