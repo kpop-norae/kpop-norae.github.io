@@ -201,18 +201,27 @@ function toggleInterest(id){
   try{localStorage.setItem('kpop-norae-interest-'+googleHash(),JSON.stringify(st))}catch(e){}
   const y=window.scrollY;const wasOpen=detail.classList.contains('open');route();window.scrollTo({top:y});if(wasOpen)openDetail(id);
 }
+const kstDay=d=>{const x=new Date(new Date(d).toLocaleString('en-US',{timeZone:'Asia/Seoul'}));return Date.UTC(x.getFullYear(),x.getMonth(),x.getDate());};
+const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
 function ddayLabel(c){
   const now=new Date();
-  const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
-  const kstDay=d=>{const x=new Date(new Date(d).toLocaleString('en-US',{timeZone:'Asia/Seoul'}));return Date.UTC(x.getFullYear(),x.getMonth(),x.getDate());};
+  const todayK=kstDay(now);
   if(c.ticket_next && new Date(c.ticket_next)>now){
-    const days=Math.round((kstDay(c.ticket_next)-kstDay(now))/864e5);
+    const days=Math.round((kstDay(c.ticket_next)-todayK)/864e5);
     return `${t('dday')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(c.ticket_next)}`;
   }
-  const showDays=Math.round((kstDay(c.start+'T00:00:00+09:00')-kstDay(now))/864e5);
-  const endDays=Math.round((kstDay((c.end||c.start)+'T00:00:00+09:00')-kstDay(now))/864e5);
-  if(endDays<0)return `${fmtD(c.start)} · Ended`;
-  return `${t('show')} ${showDays<=0?'D-Day':'D-'+showDays} · ${fmtD(c.start)}`;
+  const sK=kstDay(c.start+'T00:00:00+09:00'), eK=kstDay((c.end||c.start)+'T00:00:00+09:00');
+  if(todayK>eK)return `${fmtD(c.end||c.start)} · Ended`;
+  // explicit show dates (multi-stop tours): count down to the next remaining show
+  if(Array.isArray(c.showDates)&&c.showDates.length){
+    const next=[...c.showDates].sort().find(d=>kstDay(d+'T00:00:00+09:00')>=todayK);
+    if(!next)return `${fmtD(c.end||c.start)} · Ended`;
+    const days=Math.round((kstDay(next+'T00:00:00+09:00')-todayK)/864e5);
+    return `${t('show')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(next)}`;
+  }
+  if(todayK<sK){const days=Math.round((sK-todayK)/864e5);return `${t('show')} D-${days} · ${fmtD(c.start)}`;}
+  if(Math.round((eK-sK)/864e5)<=6)return `${t('show')} D-Day · ${fmtD(c.start)}`; // consecutive multi-day run including today
+  return `${t('show')} · ${fmtD(c.start)}–${fmtD(c.end)}`; // ongoing multi-city tour without per-date list
 }
 function sortDDay(list){
   const now=new Date();
