@@ -302,7 +302,8 @@ function ddayLabel(c){
     return `${t('dday')} ${days<=0?'D-Day':'D-'+days} · ${fmtD(c.ticket_next)}`;
   }
   const showDays=Math.round((kstDay(c.start+'T00:00:00+09:00')-kstDay(now))/864e5);
-  if(showDays<0) return `${t('ended')} · ${fmtD(c.start)}`;
+  const endDays=Math.round((kstDay((c.end||c.start)+'T00:00:00+09:00')-kstDay(now))/864e5);
+  if(endDays<0) return `${t('ended')} · ${fmtD(c.start)}`;
   return `${t('show')} ${showDays<=0?'D-Day':'D-'+showDays} · ${fmtD(c.start)}`;
 }
 function sortDDay(list){
