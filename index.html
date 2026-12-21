@@ -248,7 +248,7 @@ function carouselHtml(items){
     <div class="shade"></div>${crownHtml(c)}<div class="meta">
       <span class="badge">${esc(ddayLabel(c))}</span>${c.free?`<span class="badge free">${t('free')}</span>`:''}
       <h2>${esc(c.artist)}<br>${esc(c.title)}</h2>
-      <div class="sub">${esc(c.city)} · ${esc(c.venue)}<br>${fmt(c.start)} - ${fmt(c.end)}</div>
+      <div class="sub">📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}<br>${fmt(c.start)} - ${fmt(c.end)}</div>
     </div>${interestBtn(c)}</article>`;
   return `<section class="banner-wrap" aria-label="Ticketing D-Day order">
   <div class="carousel">${seq.map(slide).join('')}</div>
@@ -264,7 +264,7 @@ function listHtml(items){
   <div class="row ${rankClass(c)}" data-concert="${esc(c.id)}" tabindex="0" role="button">${crownHtml(c)}
     ${c.image?`<img class="thumb" src="${esc(c.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;thumb&quot;></div>'">`:'<div class="thumb"></div>'}
     <div><h3>${esc(c.artist)} — ${esc(c.title)}</h3>
-    <p><span class="dday">${esc(ddayLabel(c))}</span>${c.free?` · <span class="free">${t('free')}</span>`:''}<br>${fmt(c.start)} ~ ${fmt(c.end)}<br>${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}</p></div>
+    <p><span class="dday">${esc(ddayLabel(c))}</span>${c.free?` · <span class="free">${t('free')}</span>`:''}<br>${fmt(c.start)} ~ ${fmt(c.end)}<br>📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}</p></div>
     ${interestBtn(c)}<span class="go">›</span></div>`).join('')}</section>`;
 }
 function continentPicker(selected){
@@ -328,7 +328,7 @@ function rankingHtml(){
     const cnt=cheers[c.id]?cheers[c.id].count:0;
     return `<div class="rank-row ${i===1?'rank-silver':i===2?'rank-bronze':''}" data-concert="${esc(c.id)}"${i>=7&&!rankExpanded?' style="display:none"':''}><div class="rank-num">${i===0?'👑1':i+1}</div>${i===0?'<span class="crown-big" aria-label="No.1">👑</span>':''}
     ${c.image?`<img src="${esc(c.image)}" alt="" loading="lazy" onerror="this.remove()">`:''}
-    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}</p></div>
+    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} · 📍 ${esc(c.country)} · ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}</p></div>
     <button class="cheer ${done?'done':''}" data-cheer="${esc(c.id)}">${done?esc(t('cheered')):esc(t('cheer'))} · ${esc(t('cheerDevice'))} ${cnt}</button>
     ${interestBtn(c)}</div>`;
   }).join('');
@@ -392,7 +392,7 @@ function openDetail(id,imminent=false){
       ${imminent?`<span class="badge">🔥 ${t('mostImminent')}</span>`:''}<span class="badge">${esc(ddayLabel(c))}</span>${c.free?`<span class="badge free">${t('free')}</span>`:''}
       <h2>${esc(c.artist)}<br>${esc(c.title)}</h2>
       <div class="info"><b>${t('date')}</b> ${fmt(c.start)} - ${fmt(c.end)}<br>
-      <b>${t('venue')}</b> ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}<br>
+      <b>${t('venue')}</b> 📍 ${esc(c.country)} · ${esc(c.city)} · ${esc(c.venue)}<br>
       <b>${t('continent')}</b> ${(c.continents||[]).map(x=>t(x)).join(' · ')}
       ${c.sale_note?`<br>${esc(c.sale_note)}`:''}${c.note?`<br>${esc(c.note)}`:''}
       <br><span style="color:#999;font-size:12px">${esc(c.image_source||'')}</span></div>

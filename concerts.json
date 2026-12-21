@@ -224,7 +224,7 @@
   "end": "2027-03-28",
   "venue": "5 cities",
   "city": "BANGKOK → BULACAN → KAOHSIUNG → SINGAPORE → KUALA LUMPUR",
-  "country": "ASIA",
+  "country": "THAILAND · PHILIPPINES · TAIWAN · SINGAPORE · MALAYSIA",
   "continents": [
    "ASIA"
   ],
@@ -316,7 +316,7 @@
   "end": "2027-03-16",
   "venue": "Stadium tour",
   "city": "MELBOURNE · SYDNEY · HONG KONG · BULACAN",
-  "country": "4 CITIES",
+  "country": "AUSTRALIA · HONG KONG · PHILIPPINES",
   "continents": [
    "OCEANIA",
    "ASIA"
@@ -385,8 +385,8 @@
   "start": "2026-12-24",
   "end": "2026-12-25",
   "venue": "KINTEX",
-  "city": "Goyang",
-  "country": "South Korea",
+  "city": "GOYANG",
+  "country": "KOREA",
   "continents": [
    "ASIA"
   ],
@@ -408,8 +408,8 @@
   "start": "2026-12-24",
   "end": "2026-12-27",
   "venue": "KSPO DOME",
-  "city": "Seoul",
-  "country": "South Korea",
+  "city": "SEOUL",
+  "country": "KOREA",
   "continents": [
    "ASIA"
   ],
@@ -431,8 +431,8 @@
   "start": "2027-01-02",
   "end": "2027-01-03",
   "venue": "Ticketlink Live Arena",
-  "city": "Seoul",
-  "country": "South Korea",
+  "city": "SEOUL",
+  "country": "KOREA",
   "continents": [
    "ASIA"
   ],
