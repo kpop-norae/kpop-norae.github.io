@@ -110,6 +110,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .detail-hero-wrap.rank-silver,.detail-hero-wrap.rank-bronze{border-radius:0;overflow:hidden}
 .sharebtn{width:100%;margin-top:12px;border:0;border-radius:14px;padding:13px;background:#111;color:#fff;font-weight:900}
 
+/* live traffic counter (피클 2026-12-21) */
+.rank-counts{color:#a21caf;font-weight:700}
+.rank-row p .rank-counts{font-size:11.5px}
 /* mobile fit fixes (피클 2026-12-21) */
 .list{grid-template-columns:minmax(0,1fr)}
 @media(min-width:760px){.list{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -150,14 +153,14 @@ const CODES=['ALL','ASIA','EUROPE','NORTH_AMERICA','SOUTH_AMERICA','OCEANIA','AF
 const CONT_IMG={ASIA:'assets/continents/asia-korean-peninsula.svg',EUROPE:'assets/continents/europe.svg',NORTH_AMERICA:'assets/continents/north-america.svg',SOUTH_AMERICA:'assets/continents/south-america.svg',OCEANIA:'assets/continents/oceania.svg',AFRICA:'assets/continents/africa.svg'};
 const LANGUAGES=[['en','English'],['ko','한국어'],['ja','日本語'],['vi','Tiếng Việt'],['zh','中文'],['es','Español'],['th','ไทย'],['id','Bahasa Indonesia']];
 const I18N={
-en:{language:'Language',langTitle:'Language by Continent',concerts:'Concerts',albums:'Albums',concertsSub:'Official ticket links',albumsSub:'Released albums · Buy by continent',byContinent:'Concerts by Continent',byContinentSub:'Tap a continent — its page opens with ticketing D-Day order on top',free:'FREE',global:'Global',allConcerts:'All concerts · Ticketing D-Day order',noUpcoming:'No upcoming concerts',noContinent:'No concerts on this continent yet.',date:'Date',venue:'Venue',continent:'Continent',goods:'Official Goods Shop',ticketing:'Ticketing Go',apply:'Apply Go',released:'Released',mostImminent:'Most Imminent Ticketing',onSale:'On sale',openingSoon:'Opening Soon',sortTicketing:'Ticketing',sortShow:'Show Date',nowOnSale:'Now On Sale',rankTitle:'🔥 Live Concert Interest Ranking',rankSub:'Ranked live in your browser from official concert data: ticketing opening soon + show date soon + sold-out notes + your Google-account interest check (one per concert). No fake total counts. Recalculated every minute.',rankUpdated:'Updated',cheer:'Cheer',cheerDevice:'This device',cheered:'Cheered today',myCheer:'my interest check',interest:'Mark interest',interested:'Interest marked',shareRank:'Share ranking — help your idol climb!',loginTitle:'Sign in with Google',loginBody:'Browsing concerts and ticket links is free without signing in. Sign in only to mark interest — one check per concert per account, so it cannot be pressed over and over.',loginSetup:'Google sign-in setup is not finished yet. Interest checks open after setup.',loginClose:'Close',interestLogin:'☐ Interest (Google sign-in)',rankMore:'Show more',rankLess:'Show less',dday:'Ticketing Opens',show:'Show',ALL:'Global',ASIA:'Asia',EUROPE:'Europe',NORTH_AMERICA:'North America',SOUTH_AMERICA:'South America',OCEANIA:'Oceania',AFRICA:'Africa'},
-ko:{language:'언어',langTitle:'대륙별 언어 설정',concerts:'공연',albums:'앨범',concertsSub:'공식 예매 링크',albumsSub:'출시된 앨범 · 대륙별 구매',byContinent:'대륙별 공연',byContinentSub:'대륙을 누르면 그 페이지 맨 위가 티켓팅 D-Day 순입니다',free:'무료',global:'글로벌',allConcerts:'전체 공연 · 티켓팅 D-Day 순',noUpcoming:'예정 공연 없음',noContinent:'이 대륙 공연이 아직 없습니다.',date:'일정',venue:'장소',continent:'대륙',goods:'공식 굿즈샵',ticketing:'티켓팅 Go',apply:'신청 Go',released:'출시',mostImminent:'가장 임박한 티켓팅',onSale:'판매 중',openingSoon:'오픈 예정',sortTicketing:'티켓팅 기준',sortShow:'공연일 기준',nowOnSale:'판매 중 공연',rankTitle:'🔥 실시간 관심공연 전체 순위',rankSub:'공식 공연 데이터로 지금 이 순간 계산합니다: 티켓팅 오픈 임박 + 공연일 임박 + 매진 표기 가점 + 내 구글 계정 관심 체크(공연당 1회). 가짜 전체 수치는 없습니다. 1분마다 다시 계산합니다.',rankUpdated:'업데이트',cheer:'응원하기',cheerDevice:'이 기기',cheered:'오늘 응원 완료',myCheer:'내 관심 체크',interest:'관심 체크',interested:'관심 표시 완료',shareRank:'순위 공유하기 — 내 아이돌 순위 올리자!',loginTitle:'구글 로그인',loginBody:'공연 정보 보기와 예매 링크는 로그인 없이 다 됩니다. 관심 체크에만 구글 로그인이 필요해요. 계정당 공연 1회만 체크돼서 계속 누를 수 없습니다.',loginSetup:'구글 로그인 설정이 아직 안 끝났어요. 설정 후 관심 체크가 열립니다.',loginClose:'닫기',interestLogin:'☐ 관심 체크 (구글 로그인)',rankMore:'더보기',rankLess:'접기',dday:'티켓팅 오픈',show:'공연',ALL:'글로벌',ASIA:'아시아',EUROPE:'유럽',NORTH_AMERICA:'북아메리카',SOUTH_AMERICA:'남아메리카',OCEANIA:'오세아니아',AFRICA:'아프리카'},
-ja:{language:'言語',langTitle:'大陸別言語設定',concerts:'公演',albums:'アルバム',byContinent:'大陸別公演',free:'無料',global:'グローバル',ticketing:'チケット Go',apply:'申込 Go',mostImminent:'最も近いチケット販売',onSale:'販売中',ALL:'グローバル',ASIA:'アジア',EUROPE:'ヨーロッパ',NORTH_AMERICA:'北アメリカ',SOUTH_AMERICA:'南アメリカ',OCEANIA:'オセアニア',AFRICA:'アフリカ'},
-vi:{language:'Ngôn ngữ',langTitle:'Ngôn ngữ theo châu lục',concerts:'Concert',albums:'Album',byContinent:'Concert theo châu lục',free:'MIỄN PHÍ',global:'Toàn cầu',ticketing:'Mua vé Go',apply:'Đăng ký Go',mostImminent:'Vé sắp mở bán nhất',onSale:'Đang bán',ALL:'Toàn cầu',ASIA:'Châu Á',EUROPE:'Châu Âu',NORTH_AMERICA:'Bắc Mỹ',SOUTH_AMERICA:'Nam Mỹ',OCEANIA:'Châu Đại Dương',AFRICA:'Châu Phi'},
-zh:{language:'语言',langTitle:'按大洲设置语言',concerts:'演唱会',albums:'专辑',byContinent:'按大洲查看演唱会',free:'免费',global:'全球',ticketing:'购票 Go',apply:'申请 Go',mostImminent:'最临近的购票',onSale:'售票中',ALL:'全球',ASIA:'亚洲',EUROPE:'欧洲',NORTH_AMERICA:'北美洲',SOUTH_AMERICA:'南美洲',OCEANIA:'大洋洲',AFRICA:'非洲'},
-es:{language:'Idioma',langTitle:'Idioma por continente',concerts:'Conciertos',albums:'Álbumes',byContinent:'Conciertos por continente',free:'GRATIS',global:'Global',ticketing:'Entradas Go',apply:'Solicitar Go',mostImminent:'Entradas más próximas',onSale:'En venta',ALL:'Global',ASIA:'Asia',EUROPE:'Europa',NORTH_AMERICA:'América del Norte',SOUTH_AMERICA:'América del Sur',OCEANIA:'Oceanía',AFRICA:'África'},
-th:{language:'ภาษา',langTitle:'ภาษาตามทวีป',concerts:'คอนเสิร์ต',albums:'อัลบั้ม',byContinent:'คอนเสิร์ตตามทวีป',free:'ฟรี',global:'ทั่วโลก',ticketing:'ซื้อบัตร Go',apply:'สมัคร Go',ALL:'ทั่วโลก',ASIA:'เอเชีย',EUROPE:'ยุโรป',NORTH_AMERICA:'อเมริกาเหนือ',SOUTH_AMERICA:'อเมริกาใต้',OCEANIA:'โอเชียเนีย',AFRICA:'แอฟริกา'},
-id:{language:'Bahasa',langTitle:'Bahasa per Benua',concerts:'Konser',albums:'Album',byContinent:'Konser per Benua',free:'GRATIS',global:'Global',ticketing:'Beli Tiket Go',apply:'Daftar Go',ALL:'Global',ASIA:'Asia',EUROPE:'Eropa',NORTH_AMERICA:'Amerika Utara',SOUTH_AMERICA:'Amerika Selatan',OCEANIA:'Oseania',AFRICA:'Afrika'}};
+en:{language:'Language',langTitle:'Language by Continent',concerts:'Concerts',albums:'Albums',concertsSub:'Official ticket links',albumsSub:'Released albums · Buy by continent',byContinent:'Concerts by Continent',byContinentSub:'Tap a continent — its page opens with ticketing D-Day order on top',free:'FREE',global:'Global',allConcerts:'All concerts · Ticketing D-Day order',noUpcoming:'No upcoming concerts',noContinent:'No concerts on this continent yet.',date:'Date',venue:'Venue',continent:'Continent',goods:'Official Goods Shop',ticketing:'Ticketing Go',apply:'Apply Go',released:'Released',mostImminent:'Most Imminent Ticketing',onSale:'On sale',openingSoon:'Opening Soon',sortTicketing:'Ticketing',sortShow:'Show Date',nowOnSale:'Now On Sale',rankTitle:'🔥 Live Concert Interest Ranking',rankSub:'Live ranking from every visitor: concert link clicks (ticketing · goods) ×3 + ?c= deep-link views ×1 + Google sign-in interest checks ×5 (one per account per concert). When all counts are 0, ticketing / show date imminence breaks the tie. Refreshes every minute.',linkClicks:'Link clicks',views:'Views',interests:'Interest',rankUpdated:'Updated',cheer:'Cheer',cheerDevice:'This device',cheered:'Cheered today',myCheer:'my interest check',interest:'Mark interest',interested:'Interest marked',shareRank:'Share ranking — help your idol climb!',loginTitle:'Sign in with Google',loginBody:'Browsing concerts and ticket links is free without signing in. Sign in only to mark interest — one check per concert per account, so it cannot be pressed over and over.',loginSetup:'Google sign-in setup is not finished yet. Interest checks open after setup.',loginClose:'Close',interestLogin:'☐ Interest (Google sign-in)',rankMore:'Show more',rankLess:'Show less',dday:'Ticketing Opens',show:'Show',ALL:'Global',ASIA:'Asia',EUROPE:'Europe',NORTH_AMERICA:'North America',SOUTH_AMERICA:'South America',OCEANIA:'Oceania',AFRICA:'Africa'},
+ko:{language:'언어',langTitle:'대륙별 언어 설정',concerts:'공연',albums:'앨범',concertsSub:'공식 예매 링크',albumsSub:'출시된 앨범 · 대륙별 구매',byContinent:'대륙별 공연',byContinentSub:'대륙을 누르면 그 페이지 맨 위가 티켓팅 D-Day 순입니다',free:'무료',global:'글로벌',allConcerts:'전체 공연 · 티켓팅 D-Day 순',noUpcoming:'예정 공연 없음',noContinent:'이 대륙 공연이 아직 없습니다.',date:'일정',venue:'장소',continent:'대륙',goods:'공식 굿즈샵',ticketing:'티켓팅 Go',apply:'신청 Go',released:'출시',mostImminent:'가장 임박한 티켓팅',onSale:'판매 중',openingSoon:'오픈 예정',sortTicketing:'티켓팅 기준',sortShow:'공연일 기준',nowOnSale:'판매 중 공연',rankTitle:'🔥 실시간 관심공연 전체 순위',rankSub:'모든 방문자의 공연 링크 이동(예매·굿즈) ×3 + ?c= 유입 조회 ×1 + 구글 로그인 관심 체크 ×5(계정당 공연 1회)를 실시간 합산한 순위입니다. 수치가 모두 0이면 티켓팅·공연일 임박도로 순서를 정합니다. 1분마다 새로 계산합니다.',linkClicks:'링크클릭',views:'조회',interests:'관심',rankUpdated:'업데이트',cheer:'응원하기',cheerDevice:'이 기기',cheered:'오늘 응원 완료',myCheer:'내 관심 체크',interest:'관심 체크',interested:'관심 표시 완료',shareRank:'순위 공유하기 — 내 아이돌 순위 올리자!',loginTitle:'구글 로그인',loginBody:'공연 정보 보기와 예매 링크는 로그인 없이 다 됩니다. 관심 체크에만 구글 로그인이 필요해요. 계정당 공연 1회만 체크돼서 계속 누를 수 없습니다.',loginSetup:'구글 로그인 설정이 아직 안 끝났어요. 설정 후 관심 체크가 열립니다.',loginClose:'닫기',interestLogin:'☐ 관심 체크 (구글 로그인)',rankMore:'더보기',rankLess:'접기',dday:'티켓팅 오픈',show:'공연',ALL:'글로벌',ASIA:'아시아',EUROPE:'유럽',NORTH_AMERICA:'북아메리카',SOUTH_AMERICA:'남아메리카',OCEANIA:'오세아니아',AFRICA:'아프리카'},
+ja:{language:'言語',langTitle:'大陸別言語設定',rankSub:'全訪問者の公演リンク移動(予約・グッズ)×3 + ?c= 流入閲覧×1 + Googleログインの関心チェック×5(1アカウント1回)をリアルタイム合算した順位です。すべて0のときはチケット・公演日の近さで並びます。1分ごとに更新します。',linkClicks:'リンククリック',views:'閲覧',interests:'関心',concerts:'公演',albums:'アルバム',byContinent:'大陸別公演',free:'無料',global:'グローバル',ticketing:'チケット Go',apply:'申込 Go',mostImminent:'最も近いチケット販売',onSale:'販売中',ALL:'グローバル',ASIA:'アジア',EUROPE:'ヨーロッパ',NORTH_AMERICA:'北アメリカ',SOUTH_AMERICA:'南アメリカ',OCEANIA:'オセアニア',AFRICA:'アフリカ'},
+vi:{language:'Ngôn ngữ',langTitle:'Ngôn ngữ theo châu lục',rankSub:'Xếp hạng thời gian thực từ mọi khách truy cập: nhấp link vé · goods ×3 + lượt xem từ ?c= ×1 + quan tâm sau khi đăng nhập Google ×5 (mỗi tài khoản 1 lần cho mỗi concert). Khi tất cả bằng 0, thứ tự theo ngày mở bán / ngày diễn gần nhất. Cập nhật mỗi phút.',linkClicks:'Nhấp link',views:'Lượt xem',interests:'Quan tâm',concerts:'Concert',albums:'Album',byContinent:'Concert theo châu lục',free:'MIỄN PHÍ',global:'Toàn cầu',ticketing:'Mua vé Go',apply:'Đăng ký Go',mostImminent:'Vé sắp mở bán nhất',onSale:'Đang bán',ALL:'Toàn cầu',ASIA:'Châu Á',EUROPE:'Châu Âu',NORTH_AMERICA:'Bắc Mỹ',SOUTH_AMERICA:'Nam Mỹ',OCEANIA:'Châu Đại Dương',AFRICA:'Châu Phi'},
+zh:{language:'语言',langTitle:'按大洲设置语言',rankSub:'根据所有访客实时累计排名：演出链接跳转（购票·周边）×3 + ?c= 带来的浏览×1 + Google 登录后的关注勾选×5（每账号每演出1次）。全部为0时按开票／演出日期临近排序。每分钟刷新。',linkClicks:'链接点击',views:'浏览',interests:'关注',concerts:'演唱会',albums:'专辑',byContinent:'按大洲查看演唱会',free:'免费',global:'全球',ticketing:'购票 Go',apply:'申请 Go',mostImminent:'最临近的购票',onSale:'售票中',ALL:'全球',ASIA:'亚洲',EUROPE:'欧洲',NORTH_AMERICA:'北美洲',SOUTH_AMERICA:'南美洲',OCEANIA:'大洋洲',AFRICA:'非洲'},
+es:{language:'Idioma',langTitle:'Idioma por continente',rankSub:'Ranking en vivo de todos los visitantes: clics en enlaces (entradas · merchandise) ×3 + vistas por ?c= ×1 + interés con Google (1 por cuenta y concierto) ×5. Si todo es 0, ordena por proximidad de apertura / fecha de show. Se actualiza cada minuto.',linkClicks:'Clics enlace',views:'Vistas',interests:'Interés',concerts:'Conciertos',albums:'Álbumes',byContinent:'Conciertos por continente',free:'GRATIS',global:'Global',ticketing:'Entradas Go',apply:'Solicitar Go',mostImminent:'Entradas más próximas',onSale:'En venta',ALL:'Global',ASIA:'Asia',EUROPE:'Europa',NORTH_AMERICA:'América del Norte',SOUTH_AMERICA:'América del Sur',OCEANIA:'Oceanía',AFRICA:'África'},
+th:{language:'ภาษา',langTitle:'ภาษาตามทวีป',rankSub:'อันดับเรียลไทม์จากผู้เข้าชมทุกคน: คลิก ลิงก์ (ตั๋ว · ของที่ระลึก) ×3 + การดูจาก ?c= ×1 + กดสนใจหลังเข้าสู่ระบบ Google ×5 (บัญชีละ 1 ครั้งต่อคอนเสิร์ต) หากเป็น 0 ทั้งหมด เรียงตามวันเปิดขาย / วันแสดงที่ใกล้ที่สุด อัปเดตทุกนาที',linkClicks:'คลิก ลิงก์',views:'การดู',interests:'สนใจ',concerts:'คอนเสิร์ต',albums:'อัลบั้ม',byContinent:'คอนเสิร์ตตามทวีป',free:'ฟรี',global:'ทั่วโลก',ticketing:'ซื้อบัตร Go',apply:'สมัคร Go',ALL:'ทั่วโลก',ASIA:'เอเชีย',EUROPE:'ยุโรป',NORTH_AMERICA:'อเมริกาเหนือ',SOUTH_AMERICA:'อเมริกาใต้',OCEANIA:'โอเชียเนีย',AFRICA:'แอฟริกา'},
+id:{language:'Bahasa',langTitle:'Bahasa per Benua',rankSub:'Peringkat real-time dari semua pengunjung: klik tautan (tiket · merchandise) ×3 + kunjungan ?c= ×1 + minat via login Google ×5 (1 per akun per konser). Jika semua 0, diurutkan dari jadwal tiket / tanggal konser terdekat. Diperbarui tiap menit.',linkClicks:'Klik tautan',views:'Dilihat',interests:'Minat',concerts:'Konser',albums:'Album',byContinent:'Konser per Benua',free:'GRATIS',global:'Global',ticketing:'Beli Tiket Go',apply:'Daftar Go',ALL:'Global',ASIA:'Asia',EUROPE:'Eropa',NORTH_AMERICA:'Amerika Utara',SOUTH_AMERICA:'Amerika Selatan',OCEANIA:'Oseania',AFRICA:'Afrika'}};
 let continentLang={ALL:'en',ASIA:'en',EUROPE:'en',NORTH_AMERICA:'en',SOUTH_AMERICA:'en',OCEANIA:'en',AFRICA:'en'};
 try{continentLang={...continentLang,...JSON.parse(localStorage.getItem('kpop-norae-continent-lang')||'{}')}}catch(e){}
 let currentLang='en', concerts=[], albums=[], view='concert';
@@ -169,6 +172,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 // Google sign-in is ONLY for interest checks. Browsing concert info and opening links never requires login.
 // Fill with the public OAuth Web client ID (not a secret). Authorized JS origin: https://kpop-norae.github.io
 const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
+// 0-cost public counter (Google Apps Script + Google Sheets, all visitors share the same counts)
+const COUNTER_URL='https://script.google.com/macros/s/AKfycbznlRpHH-gLMiqjZYnOjipnGPz0DItsll3c1KgIh9dB554CdZsk9EjcRGjxtNJxM1GojQ/exec';
+let traffic={};
 let pendingInterestId=null;
 function googleHash(){try{return sessionStorage.getItem('kpop-norae-google-hash')||''}catch(e){return''}}
 async function hashSub(sub){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kpop-norae:'+sub));return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,32);}
@@ -178,6 +184,7 @@ async function onGoogleCredential(resp){
     if(!payload.sub)throw new Error('no sub');
     const h=await hashSub(payload.sub); // store only a hash of the account id; no email/name kept
     try{sessionStorage.setItem('kpop-norae-google-hash',h)}catch(e){}
+    try{const j=await fetch(COUNTER_URL+'?op=votes&uid='+h,{cache:'no-store'}).then(r=>r.json());if(j&&j.ok&&Array.isArray(j.votes)){const st={};j.votes.forEach(v=>{st[v]=true;});try{localStorage.setItem('kpop-norae-interest-'+h,JSON.stringify(st))}catch(e){}}}catch(e){}
     document.getElementById('loginGate').classList.remove('open');
     if(pendingInterestId){const id=pendingInterestId;pendingInterestId=null;toggleInterest(id);}
     else route();
@@ -197,9 +204,12 @@ function openLoginGate(id){
   else{const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=render;sc.onerror=()=>setup.textContent=t('loginSetup');document.head.appendChild(sc);}
 }
 function toggleInterest(id){
-  const st=interestState(); if(st[id])delete st[id]; else st[id]=true; // one check per concert per account
+  const st=interestState(); const on=!st[id]; if(on)st[id]=true; else delete st[id]; // one check per concert per account
   try{localStorage.setItem('kpop-norae-interest-'+googleHash(),JSON.stringify(st))}catch(e){}
+  const t0=trafficOf(id);
+  traffic[id]={link_clicks:t0.link_clicks,deep_views:t0.deep_views,interest_count:Math.max(0,t0.interest_count+(on?1:-1))}; // optimistic local count
   const y=window.scrollY;const wasOpen=detail.classList.contains('open');route();window.scrollTo({top:y});if(wasOpen)openDetail(id);
+  counterHit('interest',id,on?1:-1,googleHash());
 }
 const kstDay=d=>{const x=new Date(new Date(d).toLocaleString('en-US',{timeZone:'Asia/Seoul'}));return Date.UTC(x.getFullYear(),x.getMonth(),x.getDate());};
 const fmtD=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'Asia/Seoul'});
@@ -294,19 +304,60 @@ function albumsHtml(){
 function openingSoon(items){const now=new Date();return items.filter(c=>c.ticket_next&&new Date(c.ticket_next)>now);}
 function opened(items){const now=new Date();return items.filter(c=>!(c.ticket_next&&new Date(c.ticket_next)>now));}
 
+function trafficOf(id){const x=traffic[id]||{};return {link_clicks:Number(x.link_clicks)||0,deep_views:Number(x.deep_views)||0,interest_count:Number(x.interest_count)||0};}
+function loadTraffic(){
+  if(!COUNTER_URL)return Promise.resolve(traffic);
+  return fetch(COUNTER_URL+'?op=all',{cache:'no-store'}).then(r=>r.json()).then(j=>{if(j&&j.counts)traffic=j.counts;return traffic;}).catch(()=>traffic);
+}
+function refreshNoScroll(){const y=window.scrollY;route();window.scrollTo({top:y});}
+function syncInterest(id,active){
+  const h=googleHash(); if(!h)return;
+  const st=interestState();
+  if(active)st[id]=true; else delete st[id];
+  try{localStorage.setItem('kpop-norae-interest-'+h,JSON.stringify(st))}catch(e){}
+  if(detail.classList.contains('open')&&detailId===id&&document.querySelector('#detail [data-interest]')){const b=document.querySelector('#detail [data-interest]');if(b){b.classList.toggle('done',!!active);b.setAttribute('aria-pressed',active?'true':'false');b.textContent=active?'☑ '+t('interested'):(googleHash()?'☐ '+t('interest'):t('interestLogin'));}}
+}
+function counterHit(type,id,delta,uid){
+  if(!COUNTER_URL||!id)return Promise.resolve(null);
+  let url=COUNTER_URL+'?op=hit&type='+encodeURIComponent(type)+'&id='+encodeURIComponent(id);
+  if(type==='interest')url+='&delta='+(delta>0?1:-1)+'&uid='+encodeURIComponent(uid||googleHash());
+  return fetch(url,{cache:'no-store',keepalive:true}).then(r=>r.json()).then(j=>{
+    if(j&&j.ok&&j.counts)traffic=j.counts;
+    if(j&&j.type==='interest'&&typeof j.active==='boolean')syncInterest(id,j.active);
+    refreshNoScroll(); return j;
+  }).catch(()=>null);
+}
+function trackLink(id){
+  const t0=trafficOf(id);
+  traffic[id]={link_clicks:t0.link_clicks+1,deep_views:t0.deep_views,interest_count:t0.interest_count}; // optimistic local count
+  refreshNoScroll();
+  counterHit('link',id);
+}
+let detailId=null;
+function trackView(id){
+  try{const k='kpop-norae-viewed-'+id;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){}
+  const t0=trafficOf(id);
+  traffic[id]={link_clicks:t0.link_clicks,deep_views:t0.deep_views+1,interest_count:t0.interest_count}; // optimistic local count
+  refreshNoScroll();
+  counterHit('view',id);
+}
 function interestScore(c){
-  const now=Date.now(); let score=0; const reasons=[];
+  const now=Date.now(); const tr=trafficOf(c.id);
+  // main ranking: shared traffic (link click x3 + deep-link/detail view x1) + Google-account interest check x5
+  const core=tr.link_clicks*3+tr.deep_views*1+tr.interest_count*5;
+  // tie-breaker only (below decimal): ticketing soon + show date soon + sold out + free, used while traffic is all 0
+  let tie=0;
   if(c.ticket_next&&new Date(c.ticket_next)>now){
     const h=(new Date(c.ticket_next)-now)/36e5;
-    score+=Math.max(0,60-Math.min(60,h/4)); reasons.push('ticketing soon');
+    tie+=Math.max(0,60-Math.min(60,h/4));
   }
   const showDays=(new Date(c.start+'T00:00:00+09:00')-now)/864e5;
-  if(showDays>=-3)score+=Math.max(0,50-Math.max(0,showDays));
+  if(showDays>=-3)tie+=Math.max(0,50-Math.max(0,showDays));
   const txt=((c.sale_note||'')+' '+(c.note||'')).toLowerCase();
-  if(txt.includes('sold out'))score+=15;
-  if(c.free)score+=5;
-  if(interestState()[c.id]){score+=20;reasons.push('my interest check');}
-  return {score:Math.round(score*10)/10,reasons};
+  if(txt.includes('sold out'))tie+=15;
+  if(c.free)tie+=5;
+  tie=Math.min(0.999,tie/1000);
+  return {score:Math.round((core+tie)*1000)/1000,core,tie,traffic:tr};
 }
 function cheerState(){try{return JSON.parse(localStorage.getItem('kpop-norae-cheer')||'{}')}catch(e){return{}}}
 function interestState(){const h=googleHash();if(!h)return{};try{return JSON.parse(localStorage.getItem('kpop-norae-interest-'+h)||'{}')}catch(e){return{}}}
@@ -322,13 +373,14 @@ function rankingHtml(){
   const cheers=cheerState();
   const nowStr=new Date().toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false});
   const rows=items.map((c,i)=>{
+    const _tr=c._t||trafficOf(c.id);
     const old=prev[c.id]; const delta=old?old-(i+1):0;
     const arrow=!old?'<span class="same">NEW</span>':delta>0?`<span class="up">▲${delta}</span>`:delta<0?`<span class="down">▼${-delta}</span>`:'<span class="same">-</span>';
     const done=cheers[c.id]&&cheers[c.id].date===today;
     const cnt=cheers[c.id]?cheers[c.id].count:0;
     return `<div class="rank-row ${i===1?'rank-silver':i===2?'rank-bronze':''}" data-concert="${esc(c.id)}"${i>=7&&!rankExpanded?' style="display:none"':''}><div class="rank-num">${i===0?'👑1':i+1}</div>${i===0?'<span class="crown-big" aria-label="No.1">👑</span>':''}
     ${c.image?`<img src="${esc(c.image)}" alt="" loading="lazy" onerror="this.remove()">`:''}
-    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} · 📍 ${esc(c.country)} · ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}</p></div>
+    <div><h3>${esc(c.artist)} ${arrow}</h3><p>${esc(c.title)}<br>${esc(ddayLabel(c))} · ${fmt(c.start)} · 📍 ${esc(c.country)} · ${esc(c.city)}${interestState()[c.id]?` · ☑ ${t('myCheer')}`:''}<br><span class="rank-counts">🔗 ${t('linkClicks')} ${_tr.link_clicks} · 👀 ${t('views')} ${_tr.deep_views} · ☑ ${t('interests')} ${_tr.interest_count}</span></p></div>
     <button class="cheer ${done?'done':''}" data-cheer="${esc(c.id)}">${done?esc(t('cheered')):esc(t('cheer'))} · ${esc(t('cheerDevice'))} ${cnt}</button>
     ${interestBtn(c)}</div>`;
   }).join('');
@@ -386,6 +438,7 @@ function bindCarousel(){
 const detail=document.getElementById('detail');
 function openDetail(id,imminent=false){
   const c=concerts.find(x=>x.id===id); if(!c)return;
+  detailId=id;
   document.getElementById('detailContent').innerHTML=`
     <div class="detail-hero-wrap ${rankClass(c)}">${crownHtml(c)}${c.image?`<img class="hero" src="${esc(c.image)}" alt="${esc(c.artist)} ${esc(c.title)}">`:''}</div>
     <div class="detail-body">
@@ -397,10 +450,11 @@ function openDetail(id,imminent=false){
       ${c.sale_note?`<br>${esc(c.sale_note)}`:''}${c.note?`<br>${esc(c.note)}`:''}
       <br><span style="color:#999;font-size:12px">${esc(c.image_source||'')}</span></div>
       ${interestBtn(c,'big')}
-      ${c.goods_link?`<a class="goods-go" href="${esc(c.goods_link)}" target="_blank" rel="noopener">${t('goods')} Go</a>`:''}
-      <a class="ticket-go" href="${esc(c.link)}" target="_blank" rel="noopener">${c.free?t('apply'):t('ticketing')}</a>
+      ${c.goods_link?`<a class="goods-go" data-track-link="${esc(c.id)}" href="${esc(c.goods_link)}" target="_blank" rel="noopener">${t('goods')} Go</a>`:''}
+      <a class="ticket-go" data-track-link="${esc(c.id)}" href="${esc(c.link)}" target="_blank" rel="noopener">${c.free?t('apply'):t('ticketing')}</a>
     </div>`;
   detail.classList.add('open');
+  trackView(c.id);
 }
 /* deep links: https://kpop-norae.github.io/?c=taeyong · ?concert=taeyong · #taeyong · #/concert/taeyong */
 const DEEP_ALIASES={seventeen:'jeonghan-joshua',svt:'jeonghan-joshua',jxj:'jeonghan-joshua',jeonghan:'jeonghan-joshua',joshua:'jeonghan-joshua',jeonghanxjoshua:'jeonghan-joshua',skz:'straykids',tomorrowxtogether:'txt',army:'bts'};
@@ -423,7 +477,7 @@ function openDeepLink(){
   openDetail(c.id); return true;
 }
 function closeDetail(){
-  detail.classList.remove('open');
+  detail.classList.remove('open');detailId=null;
   let touched=false; const url=new URL(location.href);
   ['c','concert'].forEach(k=>{if(url.searchParams.has(k)){url.searchParams.delete(k);touched=true;}});
   const h=decodeURIComponent((location.hash||'').replace(/^#/,'')).replace(/^\//,'');
@@ -437,6 +491,8 @@ document.addEventListener('click',e=>{
   if(ib){e.stopPropagation();const id=ib.dataset.interest;
     if(!googleHash()){openLoginGate(id);return;} // login only here; concert viewing/links stay open
     toggleInterest(id);return;}
+  const lk=e.target.closest('[data-track-link]');
+  if(lk){trackLink(lk.dataset.trackLink);return;}
   const ch=e.target.closest('[data-cheer]');
   if(ch){e.stopPropagation();const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Seoul'});const st=cheerState();const cur=st[ch.dataset.cheer]||{count:0,date:''};
     if(cur.date!==today){st[ch.dataset.cheer]={count:cur.count+1,date:today};try{localStorage.setItem('kpop-norae-cheer',JSON.stringify(st))}catch(err){} route();}
@@ -476,7 +532,7 @@ function renderLangRows(){
 document.getElementById('langBtn').addEventListener('click',()=>{renderLangRows();langSheet.classList.add('open')});
 document.getElementById('langClose').addEventListener('click',()=>langSheet.classList.remove('open'));
 langSheet.addEventListener('click',e=>{if(e.target===langSheet)langSheet.classList.remove('open')});
-setInterval(()=>{if(view==='concert'&&!(location.hash||'').includes('continent'))route();},60000);
-Promise.all([fetch('concerts.json').then(r=>r.json()),fetch('albums.json').then(r=>r.json())])
+setInterval(()=>{loadTraffic().then(()=>{if(view==='concert'&&!(location.hash||'').includes('continent'))route();});},60000);
+Promise.all([fetch('concerts.json').then(r=>r.json()),fetch('albums.json').then(r=>r.json()),loadTraffic()])
  .then(([c,a])=>{concerts=c;albums=a;route();openDeepLink();});
 </script></body></html>
