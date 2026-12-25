@@ -220,7 +220,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const GOOGLE_CLIENT_ID='470072270560-fnat701jo8ksm547651g8kuf5145dbfp.apps.googleusercontent.com';
 // 0-cost public counter (Google Apps Script + Google Sheets, all visitors share the same counts)
 const COUNTER_URL='https://script.google.com/macros/s/AKfycbznlRpHH-gLMiqjZYnOjipnGPz0DItsll3c1KgIh9dB554CdZsk9EjcRGjxtNJxM1GojQ/exec';
-const DATA_V='20261222b'; // bump on each deploy so a cached concerts/albums json never serves stale data
+const DATA_V='20261225a'; // bump on each deploy so a cached concerts/albums json never serves stale data
 function randomSid(){try{const b=new Uint8Array(16);(window.crypto||window.msCrypto).getRandomValues(b);return [...b].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return ('sid'+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,32);}}
 function sessionSid(){try{let s=sessionStorage.getItem('kpop-norae-sid');if(s&&/^[A-Za-z0-9_-]{16,64}$/.test(s))return s;s=randomSid();sessionStorage.setItem('kpop-norae-sid',s);return s;}catch(e){return'';}}
 let traffic={};
